@@ -8,9 +8,9 @@ const Resume = () => {
   const timelineList = language === 'tr' ? [
     {
       badge: "EĞİTİM",
-      dotColor: "bg-blue-500",
-      badgeColor: "bg-blue-500/20 text-blue-400",
-      bulletColor: "text-blue-400",
+      dotColor: "bg-orange-500",
+      badgeColor: "bg-orange-500/15 text-orange-300",
+      bulletColor: "text-orange-400",
       title: "Nişantaşı Üniversitesi",
       subtitle: "Bilgisayar Mühendisliği (Lisans)",
       period: "Eyl 2021 - Tem 2026",
@@ -23,7 +23,7 @@ const Resume = () => {
             href="/sertifika/B2%20Level.pdf"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-blue-400 hover:text-blue-300 underline underline-offset-4 decoration-blue-500/50 hover:decoration-blue-400 transition-all font-medium"
+            className="text-orange-400 hover:text-orange-300 underline underline-offset-4 decoration-orange-500/50 hover:decoration-orange-400 transition-all font-medium"
           >
             B2 Seviye İngilizce Hazırlık
           </a>{" "}
@@ -34,9 +34,9 @@ const Resume = () => {
     },
     {
       badge: "DENEYİM",
-      dotColor: "bg-purple-500",
-      badgeColor: "bg-purple-500/20 text-purple-400",
-      bulletColor: "text-purple-400",
+      dotColor: "bg-[#86396E]",
+      badgeColor: "bg-[#86396E]/25 text-[#E5A3CF]",
+      bulletColor: "text-[#D47EB6]",
       title: "Lotus-AI Yapay Zeka ve Bilişim Çözümleri A.Ş.",
       subtitle: "Yazılım Stajyeri",
       period: "Kas 2025 - Oca 2026",
@@ -52,9 +52,9 @@ const Resume = () => {
     },
     {
       badge: "DENEYİM",
-      dotColor: "bg-purple-500",
-      badgeColor: "bg-purple-500/20 text-purple-400",
-      bulletColor: "text-purple-400",
+      dotColor: "bg-[#86396E]",
+      badgeColor: "bg-[#86396E]/25 text-[#E5A3CF]",
+      bulletColor: "text-[#D47EB6]",
       title: "Gaziosmanpaşa Belediyesi | Bilgi İşlem Müdürlüğü",
       subtitle: "IT Stajyeri",
       period: "Şub 2026 - Mayıs 2026",
@@ -68,9 +68,9 @@ const Resume = () => {
     },
     {
       badge: "DENEYİM",
-      dotColor: "bg-purple-500",
-      badgeColor: "bg-purple-500/20 text-purple-400",
-      bulletColor: "text-purple-400",
+      dotColor: "bg-[#86396E]",
+      badgeColor: "bg-[#86396E]/25 text-[#E5A3CF]",
+      bulletColor: "text-[#D47EB6]",
       title: "Max Potential Sporcu Kuluçka Merkezi",
       subtitle: "Yazılım Stajyeri (LMS Proje Sorumlusu)",
       period: "Mayıs 2026 - Haziran 2026",
@@ -86,9 +86,9 @@ const Resume = () => {
     },
     {
       badge: "EĞİTİM",
-      dotColor: "bg-blue-500",
-      badgeColor: "bg-blue-500/20 text-blue-400",
-      bulletColor: "text-blue-400",
+      dotColor: "bg-orange-500",
+      badgeColor: "bg-orange-500/15 text-orange-300",
+      bulletColor: "text-orange-400",
       title: "Anadolu Üniversitesi",
       subtitle: "Yapay Zekâ Destekli Kodlama (Ön Lisans)",
       period: "Ekim 2026 - Devam Ediyor",
@@ -97,12 +97,24 @@ const Resume = () => {
         "Yapay Zekâ Destekli Kodlama ön lisans programında eğitimime devam ediyorum.",
       ],
     },
+    {
+      badge: "EĞİTİM",
+      dotColor: "bg-orange-500",
+      badgeColor: "bg-orange-500/15 text-orange-300",
+      bulletColor: "text-orange-400",
+      title: "Veri Bilimi ve Makine Öğrenmesi Bootcamp",
+      subtitle: "Teknopark Ankara • NAR Kampüs • Türkiye Yapay Zeka Akademisi",
+      period: "Kasım 2026 - Aralık 2026 (Devam Ediyor)",
+      items: [
+        <>Seçili 100 katılımcı ile 4 haftalık yoğun program kapsamında <strong className="font-semibold text-white">Python, Pandas, NumPy, Matplotlib ve Scikit-learn</strong> araçlarıyla veri analizi ve makine öğrenmesi uygulamaları.</>,
+      ],
+    },
   ] : [
     {
       badge: "EDUCATION",
-      dotColor: "bg-blue-500",
-      badgeColor: "bg-blue-500/20 text-blue-400",
-      bulletColor: "text-blue-400",
+      dotColor: "bg-orange-500",
+      badgeColor: "bg-orange-500/15 text-orange-300",
+      bulletColor: "text-orange-400",
       title: "Nişantaşı University",
       subtitle: "Computer Engineering (Bachelor's Degree)",
       period: "Sep 2021 - Jul 2026",
@@ -115,7 +127,7 @@ const Resume = () => {
             href="/sertifika/B2%20Level.pdf"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-blue-400 hover:text-blue-300 underline underline-offset-4 decoration-blue-500/50 hover:decoration-blue-400 transition-all font-medium"
+            className="text-orange-400 hover:text-orange-300 underline underline-offset-4 decoration-orange-500/50 hover:decoration-orange-400 transition-all font-medium"
           >
             B2 Level English Preparatory
           </a>{" "}
@@ -126,9 +138,9 @@ const Resume = () => {
     },
     {
       badge: "EXPERIENCE",
-      dotColor: "bg-purple-500",
-      badgeColor: "bg-purple-500/20 text-purple-400",
-      bulletColor: "text-purple-400",
+      dotColor: "bg-[#86396E]",
+      badgeColor: "bg-[#86396E]/25 text-[#E5A3CF]",
+      bulletColor: "text-[#D47EB6]",
       title: "Lotus-AI Artificial Intelligence and IT Solutions Inc.",
       subtitle: "Software Intern",
       period: "Nov 2025 - Jan 2026",
@@ -144,9 +156,9 @@ const Resume = () => {
     },
     {
       badge: "EXPERIENCE",
-      dotColor: "bg-purple-500",
-      badgeColor: "bg-purple-500/20 text-purple-400",
-      bulletColor: "text-purple-400",
+      dotColor: "bg-[#86396E]",
+      badgeColor: "bg-[#86396E]/25 text-[#E5A3CF]",
+      bulletColor: "text-[#D47EB6]",
       title: "Gaziosmanpaşa Municipality | IT Department",
       subtitle: "IT Intern",
       period: "Feb 2026 - May 2026",
@@ -160,9 +172,9 @@ const Resume = () => {
     },
     {
       badge: "EXPERIENCE",
-      dotColor: "bg-purple-500",
-      badgeColor: "bg-purple-500/20 text-purple-400",
-      bulletColor: "text-purple-400",
+      dotColor: "bg-[#86396E]",
+      badgeColor: "bg-[#86396E]/25 text-[#E5A3CF]",
+      bulletColor: "text-[#D47EB6]",
       title: "Max Potential Athlete Incubator Center",
       subtitle: "Software Intern (LMS Project Lead)",
       period: "May 2026 - Jun 2026",
@@ -178,9 +190,9 @@ const Resume = () => {
     },
     {
       badge: "EDUCATION",
-      dotColor: "bg-blue-500",
-      badgeColor: "bg-blue-500/20 text-blue-400",
-      bulletColor: "text-blue-400",
+      dotColor: "bg-orange-500",
+      badgeColor: "bg-orange-500/15 text-orange-300",
+      bulletColor: "text-orange-400",
       title: "Anadolu University",
       subtitle: "AI-Assisted Coding (Associate Degree)",
       period: "Oct 2026 - Present",
@@ -189,10 +201,22 @@ const Resume = () => {
         "Continuing my education in the AI-Assisted Coding associate degree program.",
       ],
     },
+    {
+      badge: "EDUCATION",
+      dotColor: "bg-orange-500",
+      badgeColor: "bg-orange-500/15 text-orange-300",
+      bulletColor: "text-orange-400",
+      title: "Data Science and Machine Learning Bootcamp",
+      subtitle: "Teknopark Ankara • NAR Kampüs • Türkiye Yapay Zeka Akademisi",
+      period: "November 2026 - December 2026 (Ongoing)",
+      items: [
+        <>Hands-on data analysis and machine learning applications using <strong className="font-semibold text-white">Python, Pandas, NumPy, Matplotlib, and Scikit-learn</strong> within a 4-week intensive program among 100 selected participants.</>,
+      ],
+    },
   ];
 
   return (
-    <section id="resume" className="py-20 px-4 bg-bg-primary relative border-t border-white/[0.04]">
+    <section id="resume" className="py-20 px-4 bg-bg-primary relative">
       <div className="container mx-auto max-w-5xl">
         
         {/* Section Heading - Clean without eyebrow label */}
@@ -208,14 +232,14 @@ const Resume = () => {
 
         {/* Timeline Container */}
         <div className="relative">
-          <div className="absolute left-4 sm:left-8 -translate-x-1/2 top-6 bottom-6 w-0.5 bg-gradient-to-b from-blue-500 via-purple-500 to-pink-500" />
+          <div className="absolute left-4 sm:left-8 -translate-x-1/2 top-6 bottom-6 w-0.5 bg-gradient-to-b from-[#86396E] via-[#B84A58] to-[#F97316]" />
 
           {timelineList.map((item, index) => (
             <FadeIn key={item.title} delay={index * 100}>
               <div className="mb-10 relative">
                 <div className={`absolute left-4 sm:left-8 -translate-x-1/2 top-6 sm:top-7 w-4 h-4 ${item.dotColor} rounded-full border-4 border-[#08090D] z-10 shadow-sm`} />
                 <div className="ml-10 sm:ml-20">
-                  <div className="bg-gradient-to-br from-gray-900/90 to-gray-800/80 backdrop-blur-md rounded-2xl p-6 sm:p-7 border border-gray-700/50 hover:border-purple-500/50 transition-all duration-300 shadow-xl">
+                  <div className="bg-zinc-900/90 backdrop-blur-md rounded-2xl p-6 sm:p-7 border border-zinc-800 hover:border-orange-500/45 transition-all duration-300 shadow-xl">
                     <div className="flex flex-wrap items-center justify-between gap-2 mb-2">
                       <span className={`${item.badgeColor} px-3 py-1 rounded-full text-xs font-semibold`}>
                         {item.badge}
@@ -225,7 +249,7 @@ const Resume = () => {
                       </span>
                     </div>
                     <h3 className="text-xl sm:text-2xl font-bold text-white mb-1.5">{item.title}</h3>
-                    <p className="text-purple-400 font-semibold mb-3">{item.subtitle}</p>
+                    <p className="text-orange-400 font-semibold mb-3">{item.subtitle}</p>
                     <ul className="space-y-2">
                       {item.items.map((detail, idx) => (
                         <li key={idx} className="text-gray-300 text-sm sm:text-base leading-relaxed flex items-start">
@@ -248,7 +272,7 @@ const Resume = () => {
               href="/cv/Uygar_Gormez_CV.pdf"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center px-8 py-3 rounded-full font-semibold text-sm sm:text-base text-white bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 hover:from-blue-500 hover:via-purple-500 hover:to-pink-500 shadow-lg shadow-purple-600/30 hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200 cursor-pointer"
+              className="inline-flex items-center justify-center px-8 py-3 rounded-full font-semibold text-sm sm:text-base text-white bg-gradient-to-r from-[#86396E] via-[#B84A58] to-[#EA580C] hover:from-[#9B4380] hover:via-[#C85665] hover:to-[#F97316] shadow-lg shadow-orange-900/35 hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200 cursor-pointer"
             >
               <span>{language === 'tr' ? "CV İndir" : "Download CV"}</span>
             </a>

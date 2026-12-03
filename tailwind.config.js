@@ -11,9 +11,13 @@ export default {
           elevated: '#1A1C26',
         },
         brand: {
-          blue: '#3B82F6',
-          purple: '#9333EA',
-          pink: '#EC4899',
+          plum: '#86396E',
+          terracotta: '#B84A58',
+          orange: '#F97316',
+          ember: '#EA580C',
+          espresso: '#1C1412',
+          cocoa: '#291A16',
+          umber: '#43281E',
         },
         content: {
           primary: '#F5F6FA',

@@ -3,6 +3,27 @@ import { useParams, Link } from 'react-router-dom';
 import { events } from '../data/events';
 import { useLanguage } from '../context/LanguageContext';
 
+const formatDate = (date, lang) => {
+  if (!date) return '';
+  if (typeof date === 'object') return date[lang] || date.en || '';
+  if (lang === 'tr') {
+    return date
+      .replace('February', 'Şubat')
+      .replace('October', 'Ekim')
+      .replace('January', 'Ocak')
+      .replace('March', 'Mart')
+      .replace('April', 'Nisan')
+      .replace('May', 'Mayıs')
+      .replace('June', 'Haziran')
+      .replace('July', 'Temmuz')
+      .replace('August', 'Ağustos')
+      .replace('September', 'Eylül')
+      .replace('November', 'Kasım')
+      .replace('December', 'Aralık');
+  }
+  return date;
+};
+
 const EventDetail = () => {
   const { id } = useParams();
   const event = events.find((e) => e.id === id || decodeURIComponent(id) === e.id || e.id === id.replace(/ /g, '-'));
@@ -35,7 +56,7 @@ const EventDetail = () => {
         <img 
           src={event.image} 
           alt={event.title[language]} 
-          className="w-full h-full object-cover"
+          className={`w-full h-full object-cover ${event.imageClass || ''}`}
         />
         <div className="absolute inset-0 bg-gradient-to-t from-bg-primary via-bg-primary/60 to-transparent" />
         
@@ -62,8 +83,8 @@ const EventDetail = () => {
                 {event.organization}
               </span>
             </div>
-            <div className="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-purple-500/10 text-purple-300 border border-purple-500/20">
-              <span>{event.date}</span>
+            <div className="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-[#86396E]/15 text-[#E5A3CF] border border-[#86396E]/30">
+              <span>{formatDate(event.date, language)}</span>
             </div>
           </div>
 
@@ -97,7 +118,7 @@ const EventDetail = () => {
               {event.gallery.map((img, index) => (
                 <div 
                   key={index} 
-                  className="group relative h-48 overflow-hidden rounded-xl border border-white/[0.08] hover:border-purple-500/50 transition-all duration-300 cursor-pointer"
+                  className="group relative h-48 overflow-hidden rounded-xl border border-white/[0.08] hover:border-orange-500/50 transition-all duration-300 cursor-pointer"
                   onClick={() => setSelectedImage(img)}
                 >
                   <img 
@@ -126,7 +147,7 @@ const EventDetail = () => {
         >
           <button 
             aria-label="Kapat"
-            className="absolute top-4 right-4 text-white hover:text-purple-400 w-10 h-10 rounded-full bg-black/60 border border-white/10 flex items-center justify-center cursor-pointer text-base font-bold"
+            className="absolute top-4 right-4 text-white hover:text-orange-400 w-10 h-10 rounded-full bg-black/60 border border-white/10 flex items-center justify-center cursor-pointer text-base font-bold"
             onClick={() => setSelectedImage(null)}
           >
             ✕

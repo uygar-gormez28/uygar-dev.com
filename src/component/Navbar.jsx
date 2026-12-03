@@ -110,9 +110,9 @@ const Navbar = () => {
           <a
             href="#home"
             onClick={(e) => handleNavClick(e, '#home')}
-            className="font-heading font-semibold text-lg sm:text-xl tracking-tight text-white hover:text-purple-300 transition-colors cursor-pointer"
+            className="font-heading font-semibold text-lg sm:text-xl tracking-tight text-white hover:text-orange-300 transition-colors cursor-pointer"
           >
-            uygar<span className="text-purple-400">.dev</span>
+            uygar<span className="bg-gradient-to-r from-[#B85796] to-[#F97316] bg-clip-text text-transparent">.dev</span>
           </a>
 
           {/* Desktop Navigation Links with minimal underline indicator */}
@@ -132,7 +132,7 @@ const Navbar = () => {
                   {link.name}
                   {/* Underline indicator */}
                   <span
-                    className={`absolute -bottom-1 left-0 h-[2px] bg-gradient-to-r from-blue-400 via-purple-500 to-pink-500 transition-all duration-300 ${isActive ? 'w-full' : 'w-0 group-hover:w-full'
+                    className={`absolute -bottom-1 left-0 h-[2px] bg-gradient-to-r from-[#86396E] via-[#B84A58] to-[#F97316] transition-all duration-300 ${isActive ? 'w-full' : 'w-0 group-hover:w-full'
                       }`}
                   />
                 </a>
@@ -145,11 +145,11 @@ const Navbar = () => {
             <button
               onClick={toggleLanguage}
               aria-label={language === 'tr' ? "Switch to English" : "Türkçe diline geç"}
-              className="px-3 py-1.5 rounded-full text-xs font-semibold border border-white/10 text-content-secondary hover:text-white hover:border-white/25 transition-all bg-white/[0.03] backdrop-blur-md flex items-center gap-1.5 shadow-sm uppercase tracking-wider focus:outline-none focus:ring-2 focus:ring-purple-500/50 cursor-pointer"
+              className="px-3 py-1.5 rounded-full text-xs font-semibold border border-white/10 text-content-secondary hover:text-white hover:border-[#86396E]/60 transition-all bg-white/[0.03] backdrop-blur-md flex items-center gap-1.5 shadow-sm uppercase tracking-wider focus:outline-none focus:ring-2 focus:ring-orange-500/50 cursor-pointer"
             >
-              <span className={language === 'tr' ? 'text-blue-400 font-bold' : 'text-gray-500'}>TR</span>
+              <span className={language === 'tr' ? 'text-orange-400 font-bold' : 'text-gray-500'}>TR</span>
               <span className="text-gray-600 text-[10px]">/</span>
-              <span className={language === 'en' ? 'text-purple-400 font-bold' : 'text-gray-500'}>EN</span>
+              <span className={language === 'en' ? 'text-[#E5A3CF] font-bold' : 'text-gray-500'}>EN</span>
             </button>
 
             {/* Mobile Hamburger Button */}
@@ -157,7 +157,7 @@ const Navbar = () => {
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
               aria-label={isMobileMenuOpen ? "Menüyü Kapat" : "Menüyü Aç"}
               aria-expanded={isMobileMenuOpen}
-              className="lg:hidden text-content-secondary hover:text-white p-2 hover:bg-white/10 rounded-xl transition-colors focus:outline-none focus:ring-2 focus:ring-purple-500/50 cursor-pointer flex items-center justify-center w-9 h-9 text-lg"
+              className="lg:hidden text-content-secondary hover:text-white p-2 hover:bg-white/10 rounded-xl transition-colors focus:outline-none focus:ring-2 focus:ring-orange-500/50 cursor-pointer flex items-center justify-center w-9 h-9 text-lg"
             >
               {isMobileMenuOpen ? "✕" : "☰"}
             </button>
@@ -166,7 +166,7 @@ const Navbar = () => {
 
         {/* Mobile Navigation Drawer */}
         {isMobileMenuOpen && (
-          <div className="lg:hidden py-4 border-t border-white/[0.08] bg-[#0A0C12]/95 backdrop-blur-2xl rounded-2xl mb-4 px-2 shadow-2xl animate-in fade-in slide-in-from-top-2 duration-200">
+          <div className="lg:hidden py-4 border-t border-[#43281E]/60 bg-[#140F0E]/95 backdrop-blur-2xl rounded-2xl mb-4 px-2 shadow-2xl animate-in fade-in slide-in-from-top-2 duration-200">
             <div className="flex flex-col gap-1">
               {navLinks.map((link) => {
                 const isActive = activeSection === link.href;
@@ -176,7 +176,7 @@ const Navbar = () => {
                     href={link.href}
                     onClick={(e) => handleNavClick(e, link.href)}
                     className={`block py-2.5 px-4 rounded-xl text-sm font-medium transition-all ${isActive
-                      ? 'text-white bg-white/[0.1] font-semibold text-purple-300'
+                      ? 'text-orange-300 bg-[#291A16]/80 font-semibold'
                       : 'text-content-secondary hover:text-white hover:bg-white/[0.04]'
                       }`}
                   >

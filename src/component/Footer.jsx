@@ -10,16 +10,16 @@ const Footer = () => {
   };
 
   return (
-    <footer className="bg-bg-primary border-t border-white/[0.06] py-10 px-4">
+    <footer className="bg-bg-primary py-10 px-4">
       <div className="max-w-container mx-auto">
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
           
           <div className="flex items-center gap-2">
             <button
               onClick={handleScrollToTop}
-              className="text-left font-heading font-semibold text-white hover:text-purple-300 transition-colors cursor-pointer"
+              className="text-left font-heading font-semibold text-white hover:text-orange-300 transition-colors cursor-pointer"
             >
-              uygar<span className="text-purple-400">.dev</span>
+              uygar<span className="bg-gradient-to-r from-[#B85796] to-[#F97316] bg-clip-text text-transparent">.dev</span>
             </button>
             <span className="text-content-muted text-xs">•</span>
             <span className="text-xs text-content-secondary">

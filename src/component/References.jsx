@@ -7,7 +7,7 @@ const References = () => {
   const { language } = useLanguage();
 
   return (
-    <section id="references" className="py-20 px-4 bg-bg-primary relative border-t border-white/[0.04]">
+    <section id="references" className="py-20 px-4 bg-bg-primary relative">
       <div className="max-w-container mx-auto">
         
         {/* Section Heading - Clean without eyebrow label */}
@@ -25,14 +25,14 @@ const References = () => {
         <div className="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
           {references.map((ref, index) => (
             <FadeIn key={ref.name} delay={index * 150} className="h-full">
-              <article className="p-7 sm:p-8 rounded-3xl bg-white/[0.02] border border-white/[0.08] hover:border-purple-500/30 hover:bg-white/[0.04] transition-all duration-300 shadow-xl flex flex-col justify-between h-full group">
+              <article className="p-7 sm:p-8 rounded-3xl bg-white/[0.02] border border-white/[0.08] hover:border-[#86396E]/45 hover:bg-[#1C1412]/40 transition-all duration-300 shadow-xl flex flex-col justify-between h-full group">
                 
                 <div>
                   <div className="mb-4">
-                    <h3 className="text-xl sm:text-2xl font-bold font-heading text-white group-hover:text-purple-300 transition-colors">
+                    <h3 className="text-xl sm:text-2xl font-bold font-heading text-white group-hover:text-orange-300 transition-colors">
                       {ref.name}
                     </h3>
-                    <p className="text-xs sm:text-sm font-semibold text-purple-400 mt-1">
+                    <p className="text-xs sm:text-sm font-semibold text-orange-400 mt-1">
                       {ref.position[language]}
                     </p>
                   </div>
@@ -53,7 +53,7 @@ const References = () => {
                   </span>
                   <a
                     href={`mailto:${ref.email}`}
-                    className="text-xs sm:text-sm font-medium text-blue-400 hover:text-blue-300 underline underline-offset-4 decoration-blue-500/30 hover:decoration-blue-400 transition-colors"
+                    className="text-xs sm:text-sm font-medium text-orange-400 hover:text-orange-300 underline underline-offset-4 decoration-orange-500/30 hover:decoration-orange-400 transition-colors"
                   >
                     {ref.email}
                   </a>

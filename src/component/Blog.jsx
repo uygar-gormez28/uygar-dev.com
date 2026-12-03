@@ -11,7 +11,7 @@ const Blog = () => {
   const { language } = useLanguage();
 
   return (
-    <section id="blog" className="py-20 px-4 bg-bg-primary relative border-t border-white/[0.04]">
+    <section id="blog" className="py-20 px-4 bg-bg-primary relative">
       <div className="max-w-container mx-auto">
         
         {/* Section Heading - Clean without eyebrow label */}
@@ -37,14 +37,14 @@ const Blog = () => {
               <button
                 id="swiper-prev-blog"
                 aria-label={language === 'tr' ? "Önceki Yazı" : "Previous Post"}
-                className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] text-white border border-white/[0.08] hover:border-purple-500/40 flex items-center justify-center transition-all disabled:opacity-30 disabled:cursor-not-allowed cursor-pointer focus:outline-none focus:ring-2 focus:ring-purple-500/50 text-base"
+                className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] text-white border border-white/[0.08] hover:border-orange-500/45 flex items-center justify-center transition-all disabled:opacity-30 disabled:cursor-not-allowed cursor-pointer focus:outline-none focus:ring-2 focus:ring-orange-500/50 text-base"
               >
                 ←
               </button>
               <button
                 id="swiper-next-blog"
                 aria-label={language === 'tr' ? "Sonraki Yazı" : "Next Post"}
-                className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] text-white border border-white/[0.08] hover:border-purple-500/40 flex items-center justify-center transition-all disabled:opacity-30 disabled:cursor-not-allowed cursor-pointer focus:outline-none focus:ring-2 focus:ring-purple-500/50 text-base"
+                className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] text-white border border-white/[0.08] hover:border-orange-500/45 flex items-center justify-center transition-all disabled:opacity-30 disabled:cursor-not-allowed cursor-pointer focus:outline-none focus:ring-2 focus:ring-orange-500/50 text-base"
               >
                 →
               </button>
@@ -77,7 +77,7 @@ const Blog = () => {
           >
             {posts.map((post) => (
               <SwiperSlide key={post.id} className="!h-auto flex">
-                <article className="group w-full flex flex-col rounded-3xl bg-white/[0.02] border border-white/[0.08] hover:border-purple-500/40 hover:bg-white/[0.04] transition-all duration-300 overflow-hidden shadow-xl">
+                <article className="group w-full flex flex-col rounded-3xl bg-white/[0.02] border border-white/[0.08] hover:border-orange-500/40 hover:bg-[#1C1412]/40 transition-all duration-300 overflow-hidden shadow-xl">
                   
                   {/* Article Thumbnail */}
                   <div className={`relative h-44 sm:h-48 w-full overflow-hidden border-b border-white/[0.06] flex items-center justify-center ${post.bgClass || 'bg-bg-surface'}`}>
@@ -95,7 +95,7 @@ const Blog = () => {
                       <span>{post.date[language]}</span>
                     </div>
 
-                    <h4 className="text-lg sm:text-xl font-bold font-heading text-white group-hover:text-purple-300 transition-colors line-clamp-2 min-h-[3.5rem] mb-3">
+                    <h4 className="text-lg sm:text-xl font-bold font-heading text-white group-hover:text-orange-300 transition-colors line-clamp-2 min-h-[3.5rem] mb-3">
                       {post.title[language]}
                     </h4>
 
@@ -107,7 +107,7 @@ const Blog = () => {
                     <div className="mt-auto pt-4 border-t border-white/[0.06] flex items-center justify-end">
                       <Link
                         to={`/blog/${post.id}`}
-                        className="inline-flex items-center gap-1 text-xs font-semibold text-purple-400 hover:text-purple-300 transition-colors group/link"
+                        className="inline-flex items-center gap-1 text-xs font-semibold text-orange-400 hover:text-orange-300 transition-colors group/link"
                       >
                         <span>{language === 'tr' ? "Yazıyı Oku" : "Read Article"}</span>
                         <span className="group-hover/link:translate-x-0.5 transition-transform">→</span>

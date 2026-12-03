@@ -56,7 +56,7 @@ const BlogDetail = () => {
         {/* Header Card */}
         <div className="bg-[#101116]/90 backdrop-blur-xl border border-white/[0.1] rounded-3xl p-6 sm:p-10 mb-10 shadow-2xl">
           <div className="flex flex-wrap items-center gap-3 mb-4">
-            <span className="px-3 py-1 bg-purple-500/10 border border-purple-500/20 rounded-full text-xs font-semibold text-purple-300">
+            <span className="px-3 py-1 bg-[#86396E]/15 border border-[#86396E]/30 rounded-full text-xs font-semibold text-[#E5A3CF]">
               {post.category[language]}
             </span>
             <span className="text-xs text-content-secondary font-medium">
@@ -73,7 +73,7 @@ const BlogDetail = () => {
           </h1>
 
           <div className="flex items-center gap-3 pt-6 border-t border-white/[0.08]">
-            <div className="w-10 h-10 rounded-full bg-gradient-to-tr from-blue-500 to-purple-500 flex items-center justify-center font-bold text-sm text-white">
+            <div className="w-10 h-10 rounded-full bg-gradient-to-tr from-[#86396E] to-[#EA580C] flex items-center justify-center font-bold text-sm text-white">
               UG
             </div>
             <div>
@@ -94,7 +94,7 @@ const BlogDetail = () => {
           <div className="mt-12 pt-6 border-t border-white/[0.08] flex items-center justify-between">
             <Link 
               to="/#blog" 
-              className="inline-flex items-center gap-2 text-sm font-semibold text-purple-400 hover:text-purple-300 transition-colors"
+              className="inline-flex items-center gap-2 text-sm font-semibold text-orange-400 hover:text-orange-300 transition-colors"
             >
               <span>←</span>
               <span>{language === 'tr' ? "Tüm Yazılara Göz At" : "Browse All Articles"}</span>

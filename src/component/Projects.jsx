@@ -14,7 +14,7 @@ const Projects = () => {
   const otherProjects = projects.filter((p) => !p.featured);
 
   return (
-    <section id="projects" className="py-20 px-4 bg-bg-primary relative border-t border-white/[0.04]">
+    <section id="projects" className="py-20 px-4 bg-bg-primary relative">
       <div className="max-w-container mx-auto">
         
         {/* Section Heading */}
@@ -41,7 +41,7 @@ const Projects = () => {
           <div className="grid lg:grid-cols-2 gap-8">
             {featuredProjects.map((project, index) => (
               <FadeIn key={project.id} delay={index * 150} className="h-full">
-                <article className="group h-full flex flex-col rounded-3xl bg-white/[0.02] border border-white/[0.08] hover:border-purple-500/40 hover:bg-white/[0.04] transition-all duration-300 overflow-hidden shadow-xl hover:shadow-2xl hover:shadow-purple-500/10">
+                <article className="group h-full flex flex-col rounded-3xl bg-white/[0.02] border border-white/[0.08] hover:border-orange-500/40 hover:bg-[#1C1412]/40 transition-all duration-300 overflow-hidden shadow-xl hover:shadow-2xl hover:shadow-[#86396E]/15">
                   
                   {/* Screenshot Container */}
                   <div className="relative h-64 sm:h-72 w-full overflow-hidden bg-bg-surface border-b border-white/[0.06]">
@@ -63,7 +63,7 @@ const Projects = () => {
 
                   {/* Body Content */}
                   <div className="p-6 sm:p-7 flex flex-col flex-grow">
-                    <h4 className="text-2xl font-bold font-heading text-white group-hover:text-purple-300 transition-colors mb-3">
+                    <h4 className="text-2xl font-bold font-heading text-white group-hover:text-orange-300 transition-colors mb-3">
                       {project.title[language]}
                     </h4>
 
@@ -87,30 +87,38 @@ const Projects = () => {
                     <div className="mt-auto pt-4 border-t border-white/[0.08] flex items-center justify-between gap-4 flex-wrap">
                       <Link
                         to={`/project/${project.id}`}
-                        className="inline-flex items-center text-sm font-semibold text-purple-400 hover:text-purple-300 transition-colors"
+                        className="inline-flex items-center text-sm font-semibold text-orange-400 hover:text-orange-300 transition-colors"
                       >
                         {language === 'tr' ? "Detayları İncele →" : "View Project Details →"}
                       </Link>
 
                       <div className="flex items-center gap-2">
-                        {project.github && (
-                          <a
-                            href={project.github}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="px-3 py-1.5 rounded-xl bg-white/[0.04] hover:bg-white/[0.1] text-content-secondary hover:text-white border border-white/[0.08] text-xs font-semibold transition-colors"
-                          >
-                            GitHub
-                          </a>
-                        )}
                         {project.website && (
                           <a
                             href={project.website}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="px-3 py-1.5 rounded-xl bg-purple-500/10 hover:bg-purple-500/20 text-purple-300 border border-purple-500/20 text-xs font-semibold transition-colors"
+                            aria-label={`${project.title[language]} — ${
+                              project.website.includes("vercel.app")
+                                ? (language === 'tr' ? "Vercel Canlı Demo" : "Vercel Live Demo")
+                                : (language === 'tr' ? "Canlı Site" : "Live Demo")
+                            }`}
+                            className="px-3 py-1.5 rounded-xl bg-[#86396E]/20 hover:bg-[#86396E]/35 text-orange-200 border border-[#86396E]/40 text-xs font-semibold transition-colors"
                           >
-                            {language === 'tr' ? "Canlı Site →" : "Live Demo →"}
+                            {project.website.includes("vercel.app")
+                              ? (language === 'tr' ? "Vercel (Canlı) →" : "Vercel (Live) →")
+                              : (language === 'tr' ? "Canlı Site →" : "Live Demo →")}
+                          </a>
+                        )}
+                        {project.github && project.github.startsWith("http") && (
+                          <a
+                            href={project.github}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label={`${project.title[language]} — GitHub`}
+                            className="px-3 py-1.5 rounded-xl bg-white/[0.04] hover:bg-white/[0.1] text-content-secondary hover:text-white border border-white/[0.08] text-xs font-semibold transition-colors"
+                          >
+                            GitHub
                           </a>
                         )}
                       </div>
@@ -139,7 +147,7 @@ const Projects = () => {
               <button
                 id="swiper-prev-other-projects"
                 aria-label={language === 'tr' ? "Önceki Proje" : "Previous Project"}
-                className="absolute left-0 sm:left-0.5 top-1/2 -translate-y-1/2 z-20 w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-[#08090D]/90 backdrop-blur-md text-white border border-purple-500/40 hover:border-purple-400 hover:bg-purple-600/20 hover:text-purple-300 flex items-center justify-center transition-all duration-200 disabled:opacity-20 disabled:pointer-events-none cursor-pointer shadow-lg shadow-black/60 hover:shadow-purple-500/25 active:scale-95 focus:outline-none focus:ring-2 focus:ring-purple-500/50 text-base font-bold select-none"
+                className="absolute left-0 sm:left-0.5 top-1/2 -translate-y-1/2 z-20 w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-[#08090D]/90 backdrop-blur-md text-white border border-[#86396E]/50 hover:border-orange-400 hover:bg-[#86396E]/25 hover:text-orange-300 flex items-center justify-center transition-all duration-200 disabled:opacity-20 disabled:pointer-events-none cursor-pointer shadow-lg shadow-black/60 hover:shadow-orange-900/30 active:scale-95 focus:outline-none focus:ring-2 focus:ring-orange-500/50 text-base font-bold select-none"
               >
                 ←
               </button>
@@ -166,8 +174,8 @@ const Projects = () => {
                 className="!pb-4"
               >
                 {otherProjects.map((project) => (
-                  <SwiperSlide key={project.id} className="h-auto">
-                    <article className="group h-full flex flex-col rounded-2xl bg-white/[0.02] border border-white/[0.08] hover:border-purple-500/40 hover:bg-white/[0.04] transition-all duration-300 overflow-hidden shadow-lg">
+                  <SwiperSlide key={project.id} className="!h-auto flex">
+                    <article className="group h-full w-full flex flex-col rounded-2xl bg-white/[0.02] border border-white/[0.08] hover:border-orange-500/40 hover:bg-[#1C1412]/40 transition-all duration-300 overflow-hidden shadow-lg">
                       
                       {/* Project Thumbnail */}
                       <div className="relative h-44 sm:h-48 w-full overflow-hidden bg-bg-surface border-b border-white/[0.06]">
@@ -186,7 +194,7 @@ const Projects = () => {
 
                       {/* Card Content */}
                       <div className="p-5 flex flex-col flex-grow">
-                        <h4 className="text-lg font-bold font-heading text-white group-hover:text-purple-300 transition-colors mb-2">
+                        <h4 className="text-lg font-bold font-heading text-white group-hover:text-orange-300 transition-colors mb-2">
                           {project.title[language]}
                         </h4>
 
@@ -206,24 +214,44 @@ const Projects = () => {
                         </div>
 
                         {/* Footer Link */}
-                        <div className="pt-3 border-t border-white/[0.06] flex items-center justify-between">
+                        <div className="pt-3 border-t border-white/[0.06] flex items-center justify-between gap-2 flex-wrap">
                           <Link
                             to={`/project/${project.id}`}
-                            className="text-xs font-semibold text-purple-400 hover:text-purple-300 transition-colors"
+                            className="text-xs font-semibold text-orange-400 hover:text-orange-300 transition-colors"
                           >
                             {language === 'tr' ? "Detayları İncele →" : "View Details →"}
                           </Link>
 
-                          {project.website && (
-                            <a
-                              href={project.website}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              className="text-xs text-purple-300 hover:text-white transition-colors"
-                            >
-                              {language === 'tr' ? "Canlı Site →" : "Live Demo →"}
-                            </a>
-                          )}
+                          <div className="flex items-center gap-3">
+                            {project.website && (
+                              <a
+                                href={project.website}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label={`${project.title[language]} — ${
+                                  project.website.includes("vercel.app")
+                                    ? (language === 'tr' ? "Vercel Canlı Site" : "Vercel Live Demo")
+                                    : (language === 'tr' ? "Canlı Site" : "Live Demo")
+                                }`}
+                                className="text-xs text-orange-300 hover:text-white transition-colors"
+                              >
+                                {project.website.includes("vercel.app")
+                                  ? "Vercel →"
+                                  : (language === 'tr' ? "Canlı Site →" : "Live Demo →")}
+                              </a>
+                            )}
+                            {project.github && project.github.startsWith("http") && (
+                              <a
+                                href={project.github}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label={`${project.title[language]} — GitHub`}
+                                className="text-xs text-content-secondary hover:text-white transition-colors"
+                              >
+                                GitHub
+                              </a>
+                            )}
+                          </div>
                         </div>
 
                       </div>
@@ -236,7 +264,7 @@ const Projects = () => {
               <button
                 id="swiper-next-other-projects"
                 aria-label={language === 'tr' ? "Sonraki Proje" : "Next Project"}
-                className="absolute right-0 sm:right-0.5 top-1/2 -translate-y-1/2 z-20 w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-[#08090D]/90 backdrop-blur-md text-white border border-purple-500/40 hover:border-purple-400 hover:bg-purple-600/20 hover:text-purple-300 flex items-center justify-center transition-all duration-200 disabled:opacity-20 disabled:pointer-events-none cursor-pointer shadow-lg shadow-black/60 hover:shadow-purple-500/25 active:scale-95 focus:outline-none focus:ring-2 focus:ring-purple-500/50 text-base font-bold select-none"
+                className="absolute right-0 sm:right-0.5 top-1/2 -translate-y-1/2 z-20 w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-[#08090D]/90 backdrop-blur-md text-white border border-[#86396E]/50 hover:border-orange-400 hover:bg-[#86396E]/25 hover:text-orange-300 flex items-center justify-center transition-all duration-200 disabled:opacity-20 disabled:pointer-events-none cursor-pointer shadow-lg shadow-black/60 hover:shadow-orange-900/30 active:scale-95 focus:outline-none focus:ring-2 focus:ring-orange-500/50 text-base font-bold select-none"
               >
                 →
               </button>
@@ -256,7 +284,7 @@ const Projects = () => {
               href="https://github.com/uygar-gormez28"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 text-white px-6 py-2.5 rounded-full text-sm font-semibold hover:opacity-95 hover:shadow-lg hover:shadow-purple-600/30 transition-all duration-300"
+              className="inline-flex items-center bg-gradient-to-r from-[#86396E] via-[#B84A58] to-[#EA580C] text-white px-6 py-2.5 rounded-full text-sm font-semibold hover:opacity-95 hover:shadow-lg hover:shadow-orange-900/40 transition-all duration-300"
             >
               GitHub →
             </a>

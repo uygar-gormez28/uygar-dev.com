@@ -1,5 +1,292 @@
 export const projects = [
   {
+    id: "koby-ai",
+    featured: true,
+    category: {
+      tr: "AI Agent & SaaS (Buildathon '26)",
+      en: "AI Agent & SaaS (Buildathon '26)"
+    },
+    title: {
+      tr: "Koby AI",
+      en: "Koby AI"
+    },
+    description: {
+      tr: "SaaS Future Bridge Buildathon '26 kapsamında 8 saatte geliştirdiğimiz; e-ticaret ürün linklerinden canlı fiyat, stok ve yorum verilerini toplayıp satışa hazır metin, görsel ve video üreten uçtan uca AI ajanı. Veri çekme ve içerik üretme süresi 2,5 dakikadan 23 saniyeye düşürüldü.",
+      en: "An end-to-end AI agent built in 8 hours during SaaS Future Bridge Buildathon '26 that collects live pricing, stock, and customer review data from e-commerce product links to generate sales-ready copy, visuals, and videos. End-to-end extraction and content generation time was cut from 2.5 minutes down to 23 seconds."
+    },
+    detailedDescription: {
+      tr: "Koby AI, e-ticaret sitelerine (Trendyol, Hepsiburada, Amazon.com.tr, Akakçe & Cimri) dağılmış ürün, fiyat, stok ve müşteri yorumu verilerini tek bir merkezde toplayarak KOBİ'ler ve kategori ekipleri için saniyeler içinde eksiksiz bir Satış Kiti üreten uçtan uca yapay zeka ajanıdır.\n\nSaaS Future Bridge Buildathon '26 kapsamında 8 saatlik yoğun geliştirme maratonunda NovAI ekibi olarak sıfırdan geliştirdiğimiz sistem; Wiro AI ajan orkestrasyonu, Scrape.do ile anlık anti-bot veri kazıma ve fal.ai görsel/video üretim modellerini bir araya getirir. Asenkron kuyruk mimarisi ve sorgu optimizasyonları sayesinde başlangıçta 2,5 dakika süren uçtan uca çıktı üretimi 23 saniyeye (%85+ hız artışı) indirildi.",
+      en: "Koby AI is an end-to-end AI agent that aggregates fragmented pricing, stock, and customer review data across major e-commerce marketplaces (Trendyol, Hepsiburada, Amazon.com.tr, Akakce & Cimri) into a single hub and generates a complete Sales Kit for SMEs and category teams in seconds.\n\nBuilt from scratch in an 8-hour sprint during SaaS Future Bridge Buildathon '26 as team NovAI, the pipeline combines Wiro AI agent orchestration, Scrape.do live anti-bot scraping, and fal.ai visual/video generation. Through an async queue architecture and query optimizations, end-to-end output generation dropped from 2.5 minutes to 23 seconds (85%+ speed improvement)."
+    },
+    image: "/img/SaasBridge-Proje.png",
+    imageClass: "object-cover object-center",
+    website: "https://nov-ai-theta.vercel.app/",
+    github: null,
+    liveDemoNote: {
+      tr: "Not: Sponsor API kredileri aktif olduğu sürece canlı test edilebilir.",
+      en: "Note: Live testing is available as long as sponsor API credits remain active."
+    },
+    tags: ["Next.js", "TypeScript", "Wiro AI", "Scrape.do", "fal.ai", "Tailwind CSS"],
+    documents: [],
+    caseStudy: {
+      clientOrContext: {
+        tr: "SaaS Future Bridge Buildathon '26 (NovAI Ekibi)",
+        en: "SaaS Future Bridge Buildathon '26 (NovAI Team)"
+      },
+      timeline: {
+        tr: "Aralık 2026 (8 Saatlik Buildathon)",
+        en: "December 2026 (8-Hour Buildathon)"
+      },
+      role: {
+        tr: "Full Stack Developer & AI Pipeline Mimarı",
+        en: "Full Stack Developer & AI Pipeline Architect"
+      },
+      status: {
+        tr: "Canlı Demo / Buildathon Finalisti",
+        en: "Live Demo / Buildathon Finalist"
+      },
+      overview: {
+        tr: "Koby AI, pazaryeri KOBİ'leri ve kategori yönetim ekipleri için geliştirilmiş otonom bir Yapay Zekâ Satış Kiti Motorudur. Kullanıcı yalnızca bir ürün linki yapıştırır; sistem arka planda rakip fiyatlarını, stok durumunu ve 20'den fazla gerçek müşteri yorumunu canlı çekerek Pazar Kartı, Müşteri Sesi Analizi, SEO uyumlu ürün metni, AI stüdyo/ürün kullanım görseli ve 5-8 saniyelik tanıtım videosunu tek bir akışta üretir.",
+        en: "Koby AI is an autonomous AI Sales Kit Engine built for marketplace SMEs and category management teams. Users simply paste a product URL; the system extracts live competitor prices, stock status, and 20+ verified customer reviews to automatically produce a Market Card, Voice of Customer analysis, SEO-optimized product copy, AI studio/lifestyle visuals, and a 5–8 second promotional video in one unified flow."
+      },
+      problem: {
+        tr: "E-ticaret satıcıları ve kategori ekipleri; rakip fiyat takibi, müşteri yorumlarından içgörü çıkarma, SEO uyumlu ürün açıklaması yazma ve ürün görseli/videosu hazırlama süreçlerini farklı platformlarda manuel yürütmek zorunda kalıyordu. Pazar araştırması ve ajans kalitesinde içerik üretimi günler veya saatler sürerken, pazaryerlerindeki anti-bot engelleri gerçek zamanlı veri toplamayı zorlaştırıyordu.",
+        en: "E-commerce sellers and category teams had to manually juggle competitor price checks, customer review mining, SEO copywriting, and product visual/video creation across disconnected tools. Gathering market intelligence and producing agency-grade sales assets took hours or days, while marketplace anti-bot protections hindered reliable live data extraction."
+      },
+      goals: {
+        tr: [
+          "E-ticaret sitelerine dağılmış canlı fiyat, stok ve yorum verilerini tek bir merkezde toplamak.",
+          "KOBİ ve kategori ekipleri için otomatik Satış Kiti (Pazar kartı, Müşteri sesi analizi, SEO uyumlu ürün metni, ürün kullanım görseli ve 5-8 sn tanıtım videosu) üretmek.",
+          "Wiro AI, Scrape.do ve fal.ai servislerini tek bir kesintisiz orkestrasyon hattında birleştirmek.",
+          "Asenkron kuyruk ve sorgu optimizasyonlarıyla uçtan uca üretim süresini 30 saniyenin altına düşürmek."
+        ],
+        en: [
+          "Consolidate fragmented live pricing, stock, and customer review data across e-commerce sites into a single hub.",
+          "Automatically generate a complete Sales Kit (Market Card, Voice of Customer analysis, SEO product copy, lifestyle visual, and 5–8s promo video) for SMEs and category teams.",
+          "Integrate Wiro AI, Scrape.do, and fal.ai into a seamless multi-agent orchestration pipeline.",
+          "Cut end-to-end generation latency under 30 seconds via async queueing and query optimizations."
+        ]
+      },
+      solution: {
+        tr: "Wiro AI orkestrasyonu, Scrape.do ile anlık anti-bot veri kazıma ve fal.ai medya üretimi Next.js tabanlı tek bir platformda entegre edildi. Ürün linki girildiğinde Scrape.do canlı ürün ve yorum verilerini çekerken Wiro AI ajanları pazar kartını, müşteri sesi analizini ve SEO metnini üretir; eşzamanlı asenkron kuyruk üzerinden fal.ai ürün kullanım görselini ve 5-8 saniyelik tanıtım videosunu oluşturur. Yapılan asenkron kuyruk ve sorgu optimizasyonları ile başlangıçta 2,5 dakika süren uçtan uca çıktı üretimi 23 saniyeye (%85+ hız artışı) indirildi.",
+        en: "We integrated Wiro AI orchestration, Scrape.do live anti-bot scraping, and fal.ai media generation on a unified Next.js platform. Once a product URL is submitted, Scrape.do retrieves live pricing, stock, and review streams while Wiro AI agents synthesize the market card, voice-of-customer insights, and SEO copy; in parallel, an async queue triggers fal.ai to generate lifestyle visuals and a 5–8s promo video. Through async queueing and query optimization, total generation time dropped from 2.5 minutes to 23 seconds (85%+ faster)."
+      },
+      features: [
+        {
+          number: "01",
+          title: {
+            tr: "Canlı Veri Kazıma & Pazar Kartı",
+            en: "Live Scraping & Market Card"
+          },
+          description: {
+            tr: "Scrape.do altyapısıyla Trendyol, Hepsiburada ve Amazon ürün linklerinden anti-bot engellerini aşarak anlık fiyat, stok ve rakip verisi çeker; karşılaştırmalı Pazar Kartı üretir.",
+            en: "Uses Scrape.do to bypass anti-bot guards on Trendyol, Hepsiburada, and Amazon links, extracting real-time pricing, stock, and competitor data into a structured Market Card."
+          }
+        },
+        {
+          number: "02",
+          title: {
+            tr: "Müşteri Sesi Analizi & SEO Ürün Metni",
+            en: "Voice of Customer & SEO Copy"
+          },
+          description: {
+            tr: "20+ gerçek müşteri yorumunu Wiro AI ile analiz ederek güçlü/zayıf yönleri çıkarır ve pazaryeri dönüşümünü artıran SEO uyumlu ürün metni oluşturur.",
+            en: "Analyzes 20+ real customer reviews with Wiro AI to extract sentiment insights and generate conversion-focused, SEO-optimized product descriptions."
+          }
+        },
+        {
+          number: "03",
+          title: {
+            tr: "AI Stüdyo Görseli & 5-8 sn Tanıtım Videosu",
+            en: "AI Studio Visuals & 5–8s Promo Video"
+          },
+          description: {
+            tr: "fal.ai modelleri aracılığıyla ürünün profesyonel kullanım görsellerini ve sosyal medya/vitrin kullanımına hazır 5-8 saniyelik tanıtım videosunu otomatik üretir.",
+            en: "Leverages fal.ai models to automatically produce studio-grade product lifestyle visuals and a 5–8 second promotional video ready for storefronts and social ads."
+          }
+        },
+        {
+          number: "04",
+          title: {
+            tr: "Asenkron Kuyruk ile 23 Saniyede Üretim",
+            en: "23-Second Async Pipeline Execution"
+          },
+          description: {
+            tr: "Sıralı çalışan görevlerin paralel kuyruk mimarisine taşınmasıyla başlangıçta 2,5 dakika süren tüm Satış Kiti üretimi 23 saniyeye düşürüldü.",
+            en: "Parallelized sequential stages into an async queue architecture, cutting full Sales Kit generation time from 2.5 minutes down to 23 seconds."
+          }
+        }
+      ],
+      contributions: [
+        {
+          category: {
+            tr: "AI Orkestrasyon & Veri Kazıma",
+            en: "AI Orchestration & Scraping"
+          },
+          items: {
+            tr: [
+              "Scrape.do entegrasyonu ile e-ticaret sitelerinden anti-bot korumalı canlı fiyat, stok ve yorum kazıma hattını kurdum.",
+              "Wiro AI ajan iş akışlarını tasarlayarak Pazar Kartı, Müşteri Sesi Analizi ve SEO metni üretimini otomatize ettim.",
+              "fal.ai API entegrasyonuyla ürün görseli ve 5-8 sn tanıtım videosu üretimini sisteme bağladım."
+            ],
+            en: [
+              "Built the anti-bot resilient live scraping pipeline for price, stock, and reviews via Scrape.do.",
+              "Designed Wiro AI agent workflows to automate Market Card, Voice of Customer, and SEO copy generation.",
+              "Integrated fal.ai APIs for automated product lifestyle visuals and 5–8s promotional video generation."
+            ]
+          }
+        },
+        {
+          category: {
+            tr: "Performans Optimizasyonu",
+            en: "Performance Optimization"
+          },
+          items: {
+            tr: [
+              "Ardışık bekleyen scraping, LLM ve medya üretim çağrılarını asenkron kuyruk ve paralel yürütme yapısına geçirdim.",
+              "Sorgu ve payload optimizasyonlarıyla 2,5 dakikalık uçtan uca süreyi 23 saniyeye (%85+ hız artışı) indirdim."
+            ],
+            en: [
+              "Refactored sequential scraping, LLM, and media jobs into a parallelized async queue pipeline.",
+              "Reduced end-to-end generation time from 2.5 minutes to 23 seconds (85%+ speedup) via query optimizations."
+            ]
+          }
+        },
+        {
+          category: {
+            tr: "Frontend & Canlı Sunum",
+            en: "Frontend & Live Demo"
+          },
+          items: {
+            tr: [
+              "Next.js, TypeScript ve Tailwind CSS ile tek link girişli hızlı Satış Kiti arayüzünü geliştirdim.",
+              "8 saatlik buildathon sonunda ana sahnede jüri önünde 3 dakikalık canlı demo sunumunu gerçekleştirdik."
+            ],
+            en: [
+              "Built the single-URL Sales Kit interface using Next.js, TypeScript, and Tailwind CSS.",
+              "Delivered a 3-minute live demo on the main stage in front of the jury after the 8-hour buildathon."
+            ]
+          }
+        }
+      ],
+      techStackCategorized: {
+        frontend: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
+        backend: ["Wiro AI", "Scrape.do", "fal.ai", "Next.js API Routes"],
+        database: ["Async Queue Pipeline", "In-Memory Caching", "Structured JSON"],
+        tools: ["Vercel", "Git & GitHub", "REST APIs"]
+      },
+      architecture: {
+        summary: {
+          tr: "Kullanıcı ürün linkini Next.js arayüzünden gönderdiğinde Next.js API katmanı asenkron kuyruk başlatır. Scrape.do canlı ürün ve yorum verisini çekerken Wiro AI ajanları metin ve pazar analizini oluşturur; eşzamanlı olarak fal.ai ürün görselini ve 5-8 sn tanıtım videosunu üreterek 23 saniyede tüm Satış Kitini arayüze döner.",
+          en: "When a product link is submitted through the Next.js UI, the API layer initiates an async queue. Scrape.do fetches live product and review streams while Wiro AI agents synthesize market analytics and SEO copy, running concurrently with fal.ai visual and 5–8s video generation to deliver the full Sales Kit in 23 seconds."
+        },
+        flow: [
+          { from: "Client Browser (Next.js)", to: "API Route & Async Queue", label: "Product URL Submission" },
+          { from: "Async Queue", to: "Scrape.do Live Scraper", label: "Anti-Bot Price, Stock & Reviews" },
+          { from: "Async Queue", to: "Wiro AI Agent Pipeline", label: "Market Card, VoC & SEO Copy" },
+          { from: "Async Queue", to: "fal.ai Media Engine", label: "Product Visual & 5–8s Promo Video" }
+        ]
+      },
+      developmentProcess: [
+        {
+          step: "01",
+          title: {
+            tr: "Kapsam & Veri Hattı Kurulumu (0-2. Saat)",
+            en: "Scope & Scraping Pipeline (Hours 0–2)"
+          },
+          description: {
+            tr: "KOBİ satış kiti çıktıları belirlendi ve Scrape.do ile pazaryeri linklerinden canlı veri/yorum çekme servisi ayağa kaldırıldı.",
+            en: "Defined SME Sales Kit outputs and set up live product and review extraction via Scrape.do."
+          }
+        },
+        {
+          step: "02",
+          title: {
+            tr: "Wiro AI & fal.ai Entegrasyonu (2-5. Saat)",
+            en: "Wiro AI & fal.ai Integration (Hours 2–5)"
+          },
+          description: {
+            tr: "Wiro AI ajanlarıyla pazar kartı, müşteri sesi analizi ve SEO metni; fal.ai ile ürün görseli ve 5-8 sn video üretimi bağlandı.",
+            en: "Wired Wiro AI agents for analytics/SEO copy and fal.ai for product visuals and 5–8s video generation."
+          }
+        },
+        {
+          step: "03",
+          title: {
+            tr: "Asenkron Kuyruk & Hız Optimizasyonu (5-7. Saat)",
+            en: "Async Queue & Speed Optimization (Hours 5–7)"
+          },
+          description: {
+            tr: "Paralel işleme ve sorgu optimizasyonları uygulanarak ilk etapta 2,5 dakika süren akış 23 saniyeye düşürüldü.",
+            en: "Introduced parallel async queues and query optimizations, cutting total latency from 2.5 minutes to 23 seconds."
+          }
+        },
+        {
+          step: "04",
+          title: {
+            tr: "Vercel Dağıtımı & Ana Sahne Demosu (7-8. Saat)",
+            en: "Vercel Deployment & Main Stage Demo (Hours 7–8)"
+          },
+          description: {
+            tr: "Uygulama Vercel üzerinde yayına alındı ve ana sahnede jüri önünde 3 dakikalık canlı demo başarıyla sunuldu.",
+            en: "Deployed to Vercel and delivered a live 3-minute main-stage demo in front of the jury."
+          }
+        }
+      ],
+      challenges: [
+        {
+          title: {
+            tr: "Anti-Bot Korumalı Canlı Veri Kazıma",
+            en: "Live E-Commerce Scraping Behind Anti-Bot Guards"
+          },
+          problem: {
+            tr: "Trendyol, Hepsiburada ve Amazon gibi pazaryerleri standart HTTP isteklerini engelleyerek canlı fiyat, stok ve yorum çekmeyi durduruyordu.",
+            en: "Major marketplaces block standard scrapers, preventing real-time extraction of pricing, stock, and customer reviews."
+          },
+          solution: {
+            tr: "Scrape.do altyapısı entegre edilerek hedef ürün sayfalarından gerçek zamanlı DOM/HTML verisi ve 20+ yorum güvenilir biçimde ayrıştırıldı.",
+            en: "Integrated Scrape.do to reliably bypass anti-bot shields and parse live product metadata and 20+ reviews in real time."
+          },
+          outcome: {
+            tr: "Sahte/statik veri yerine her istekte gerçek ve güncel pazaryeri verisiyle analiz üretildi.",
+            en: "Every live demo request processed authentic, real-time marketplace data instead of mock datasets."
+          }
+        },
+        {
+          title: {
+            tr: "2,5 Dakikadan 23 Saniyeye Performans Optimizasyonu",
+            en: "Cutting End-to-End Latency from 2.5 Minutes to 23 Seconds"
+          },
+          problem: {
+            tr: "Veri kazıma, Wiro AI analizleri ve fal.ai görsel/video üretimi art arda çalıştığında toplam bekleme süresi 2,5 dakikaya çıkıyordu ve sahne demosunda kullanılamazdı.",
+            en: "Running scraping, Wiro AI agents, and fal.ai visual/video generation sequentially took 2.5 minutes, far too slow for a live stage demo."
+          },
+          solution: {
+            tr: "Bağımsız adımlar asenkron kuyruk yapısına alınarak paralel çalıştırıldı; kazıma sorguları ve prompt payload'ları sadeleştirildi.",
+            en: "Refactored independent tasks into parallel async queues and streamlined scraping queries and prompt payloads."
+          },
+          outcome: {
+            tr: "Uçtan uca çıktı üretimi 23 saniyeye (%85+ hız artışı) indirilerek akıcı bir canlı demo deneyimi sağlandı.",
+            en: "Achieved 23-second end-to-end generation (85%+ faster), enabling a seamless live stage demo."
+          }
+        }
+      ],
+      lessonsLearned: {
+        tr: [
+          "8 saatlik yüksek tempolu bir buildathon ortamında kapsamı net tutup çalışan bir uçtan uca ürün çıkarmanın önemini deneyimledim.",
+          "Çoklu AI ve scraping servislerini sıralı yerine asenkron kuyruklarla orkestre etmenin kullanıcı bekleme süresinde %85+ iyileşme sağladığını pratikte gördüm.",
+          "Canlı veri kazıma (Scrape.do), ajan orkestrasyonu (Wiro AI) ve medya üretimini (fal.ai) tek bir SaaS ürününde birleştirme tecrübesi kazandım."
+        ],
+        en: [
+          "Experienced firsthand how tight scoping enables shipping a complete end-to-end product during an 8-hour buildathon.",
+          "Observed an 85%+ latency reduction by replacing sequential AI/scraping calls with parallel async queue orchestration.",
+          "Gained practical mastery combining live scraping (Scrape.do), agent workflows (Wiro AI), and media generation (fal.ai) in one SaaS flow."
+        ]
+      },
+      gallery: []
+    }
+  },
+  {
     id: "certifi",
     featured: true,
     category: {
@@ -20,7 +307,7 @@ export const projects = [
     },
     image: "/img/certifi.png",
     imageClass: "object-cover object-top",
-    github: "https://github.com/uygar-gormez28",
+    github: null,
     website: null,
     tags: ["Next.js", "React", "TypeScript", "Supabase", "PostgreSQL", "Tailwind CSS"],
     documents: [],
@@ -294,7 +581,7 @@ export const projects = [
   },
   {
     id: "conlaysjcrown",
-    featured: true,
+    featured: false,
     category: {
       tr: "E-Ticaret Platformu (Freelance)",
       en: "E-Commerce Platform (Freelance)"
@@ -501,6 +788,219 @@ export const projects = [
           caption: {
             tr: "Conlays J Crown - E-Ticaret Vitrini",
             en: "Conlays J Crown - E-Commerce Storefront"
+          }
+        }
+      ]
+    }
+  },
+  {
+    id: "notlarsende",
+    featured: false,
+    category: {
+      tr: "Akademik Paylaşım Platformu",
+      en: "Academic Sharing Platform"
+    },
+    title: {
+      tr: "NotlarSende",
+      en: "NotlarSende"
+    },
+    description: {
+      tr: "Üniversite öğrencilerinin ders notlarını dijital ortamda saklamasını ve paylaşmasını sağlayan kapsamlı bir not paylaşım platformudur.",
+      en: "A comprehensive note-sharing platform that enables university students to store and share their course notes digitally."
+    },
+    detailedDescription: {
+      tr: "NotlarSende, üniversite öğrencilerinin ders notlarını dijital ortamda saklamasını ve paylaşmasını sağlayan kapsamlı bir not paylaşım platformudur.\n\nGelişmiş arama ve filtreleme özellikleri ile öğrenciler ihtiyaç duydukları ders notlarına kolayca erişebilirler. Kullanıcılar kendi notlarını yükleyebilir, başkalarının notlarını inceleyebilir ve yorum yapabilirler. Django framework'ü ile güvenli ve hızlı bir altyapı sunulur.",
+      en: "NotlarSende is a comprehensive academic collaboration platform enabling university students to digitally store, categorize, and discover lecture notes.\n\nFeaturing multi-tier search and filtering, students easily find notes tailored to their university, department, and course codes. Built with the Django framework, it provides secure user authentication and structured document archiving."
+    },
+    image: "/img/Not.png",
+    github: "https://github.com/uygar-gormez28/NotlarSende",
+    tags: ["Django", "Python", "HTML5", "CSS3", "JavaScript"],
+    documents: [],
+    caseStudy: {
+      clientOrContext: {
+        tr: "Üniversite Öğrencileri & Akademik Topluluk",
+        en: "University Students & Academic Community"
+      },
+      timeline: {
+        tr: "Akademik Proje / Bağımsız Geliştirme",
+        en: "Academic Project / Independent Build"
+      },
+      role: {
+        tr: "Full Stack Developer (Backend Ağırlıklı)",
+        en: "Full Stack Developer (Backend Focused)"
+      },
+      status: {
+        tr: "Tamamlandı & Açık Kaynak",
+        en: "Completed & Open Source"
+      },
+      overview: {
+        tr: "NotlarSende, üniversite öğrencilerinin dönem boyunca tuttuğu ders notlarını, vize/final hazırlık özetlerini ve dokümanlarını üniversite, bölüm ve ders kodu hiyerarşisi altında organize edip paylaştığı bir web platformudur.",
+        en: "NotlarSende is a structured academic sharing hub where college students organize and share lecture notes, exam prep sheets, and study materials categorized by university, department, and course codes."
+      },
+      problem: {
+        tr: "Öğrencilerin sınav dönemlerinde kaliteli ders notlarına ulaşması çoğunlukla WhatsApp grupları ve kaybolan linkler yüzünden oldukça güçtür. Aranan geçmiş dönem notları bulunamaz ve bilgi paylaşımı düzensizdir.",
+        en: "Students struggle to locate reliable lecture notes during exam weeks due to scattered chat threads and broken cloud links. Historical course materials disappear without a searchable catalog."
+      },
+      goals: {
+        tr: [
+          "Üniversite, fakülte, bölüm ve ders kodu bazlı hiyerarşik bir dosya indeksleme sistemi kurmak.",
+          "Öğrencilerin güvenli profil açıp not yükleyebileceği ve diğer notları oylayabileceği bir yapı oluşturmak.",
+          "Python ve Django altyapısıyla güvenli dosya doğrulama ve kullanıcı yetkilendirmesi sağlamak."
+        ],
+        en: [
+          "Build a hierarchical database index linking University → Department → Course → Document.",
+          "Provide secure student authentication, file uploading, and peer commentary features.",
+          "Utilize Python and Django to validate documents and enforce server-side security."
+        ]
+      },
+      solution: {
+        tr: "Django'nun Model-View-Template (MVT) mimarisi kullanılarak ilişkisel bir veri tabanı şeması modellendi. Kullanıcılar yüklemek istedikleri notun ders kodunu ve dönemini seçerek PDF/resim formatında dosya yükleyebilir; gelişmiş arama çubuğu ile tüm içerikler saniyeler içinde taranabilir.",
+        en: "Implemented a relational Django MVT architecture with custom models for universities, courses, and materials. Students tag uploads with academic metadata, enabling fast multi-level keyword filtering."
+      },
+      features: [
+        {
+          number: "01",
+          title: {
+            tr: "Hiyerarşik Arama & Filtreleme",
+            en: "Hierarchical Search & Filtering"
+          },
+          description: {
+            tr: "Üniversite, bölüm ve ders adına göre dinamik filtreleme motoru ile anında not bulma.",
+            en: "Instant note discovery filtered dynamically by university, department, and course titles."
+          }
+        },
+        {
+          number: "02",
+          title: {
+            tr: "Güvenli Öğrenci Oturumu & Profil",
+            en: "Secure Student Authentication"
+          },
+          description: {
+            tr: "Django Auth sistemi ile güvenli parola saklama, profil yönetimi ve yüklenen notların takibi.",
+            en: "Built on Django Auth for encrypted credentials, profile management, and upload tracking."
+          }
+        },
+        {
+          number: "03",
+          title: {
+            tr: "Doküman Yükleme & Doğrulama",
+            en: "Document Upload Validation"
+          },
+          description: {
+            tr: "Sunucu tarafında dosya uzantısı, boyutu ve güvenliği denetlenen dosya yükleme mekanizması.",
+            en: "Server-side MIME type and size checks safeguarding against malicious file uploads."
+          }
+        }
+      ],
+      contributions: [
+        {
+          category: {
+            tr: "Full Stack Geliştirme",
+            en: "Full Stack Implementation"
+          },
+          items: {
+            tr: [
+              "Django modellerini (University, Department, Course, Note) ve ilişkisel veritabanı şemasını tasarladım.",
+              "Kullanıcı giriş, kayıt ve oturum yönetimi akışlarını Django Auth ile uyguladım.",
+              "Ders notları için filtreleme ve arama sorgularını optimize ettim."
+            ],
+            en: [
+              "Architected relational Django models (University, Department, Course, Note) and database schemas.",
+              "Implemented student authentication, session lifecycles, and access guards with Django Auth.",
+              "Optimized database queries for multi-parameter academic filtering."
+            ]
+          }
+        }
+      ],
+      techStackCategorized: {
+        frontend: ["HTML5", "CSS3 / Bootstrap", "JavaScript (Vanilla)"],
+        backend: ["Python", "Django Framework (MVT Architecture)"],
+        database: ["SQLite / PostgreSQL", "Django ORM"],
+        tools: ["Git & GitHub", "Virtualenv", "VS Code"]
+      },
+      architecture: {
+        summary: {
+          tr: "Klasik ve sağlam Django Model-View-Template mimarisi. Kullanıcı istekleri Django URL yönlendiricisi üzerinden filtrelenir; ORM üzerinden veritabanı sorguları yapılarak şablonlara güvenle render edilir.",
+          en: "Standard Django Model-View-Template pattern: requests route through Django views, queried via Django ORM, and rendered with server-side templates."
+        },
+        flow: [
+          { from: "Student Browser", to: "Django URL Router", label: "Search & View Requests" },
+          { from: "Django Views", to: "Django ORM", label: "Relational Queries" },
+          { from: "Django ORM", to: "Database (SQLite/PostgreSQL)", label: "Course & Document Data" },
+          { from: "Django Views", to: "Static & Media Storage", label: "PDF / Note Retrieval" }
+        ]
+      },
+      developmentProcess: [
+        {
+          step: "01",
+          title: {
+            tr: "İlişkisel Veritabanı Tasarımı",
+            en: "Relational Schema Modeling"
+          },
+          description: {
+            tr: "Akademik hiyerarşiyi temsil eden modeller kurgulandı ve migration'lar hazırlandı.",
+            en: "Designed relational models reflecting academic hierarchies with foreign key constraints."
+          }
+        },
+        {
+          step: "02",
+          title: {
+            tr: "Yetkilendirme & CRUD İşlemleri",
+            en: "Auth & Core CRUD Workflows"
+          },
+          description: {
+            tr: "Not yükleme, listeleme, silme ve kullanıcı profili yetki kontrolleri kodlandı.",
+            en: "Programmed file uploading, listing, deletion, and authorization checks in Django."
+          }
+        },
+        {
+          step: "03",
+          title: {
+            tr: "Arama Arayüzü & Testler",
+            en: "Search Interface & Testing"
+          },
+          description: {
+            tr: "Arama ve filtreleme formları test edildi; dosya boyutu limitleri doğrulandı.",
+            en: "Conducted testing on search queries, file validation rules, and template responsiveness."
+          }
+        }
+      ],
+      challenges: [
+        {
+          title: {
+            tr: "Çok Seviyeli Akademik Filtreleme",
+            en: "Multi-Level Academic Category Filtering"
+          },
+          problem: {
+            tr: "Bir üniversite seçildiğinde sadece o üniversiteye ait bölümlerin ve ders kodlarının dinamik listelenmesi gerekiyordu.",
+            en: "Filtering courses required dynamic dependency so selecting a university only displayed related departments."
+          },
+          solution: {
+            tr: "Django view seviyesinde optimize edilmiş query parametreleri ve ilişkisel `select_related` sorguları kullanılarak gereksiz veritabanı yükü önlendi.",
+            en: "Utilized indexed query params and optimized `select_related` ORM calls to ensure sub-millisecond lookups."
+          },
+          outcome: {
+            tr: "Büyük not arşivlerinde bile hızlı ve hatasız arama performansı elde edildi.",
+            en: "Achieved instantaneous query response times across nested course catalogs."
+          }
+        }
+      ],
+      lessonsLearned: {
+        tr: [
+          "Python ve Django ekosisteminde MVC/MVT mimarisinin ve Django ORM yeteneklerinin derinlemesine kavranması.",
+          "Sunucu taraflı dosya yükleme güvenliği ve kullanıcı girdisi doğrulama prensiplerinin pekiştirilmesi."
+        ],
+        en: [
+          "Gained solid proficiency in Django's MVT pattern, ORM query optimizations, and form validations.",
+          "Reinforced principles of server-side file sanitation and defensive security checks."
+        ]
+      },
+      gallery: [
+        {
+          url: "/img/Not.png",
+          caption: {
+            tr: "NotlarSende - Akademik Not Paylaşım Ana Sayfası",
+            en: "NotlarSende - Academic Note Sharing Homepage"
           }
         }
       ]
@@ -721,219 +1221,6 @@ export const projects = [
     }
   },
   {
-    id: "notlarsende",
-    featured: false,
-    category: {
-      tr: "Akademik Paylaşım Platformu",
-      en: "Academic Sharing Platform"
-    },
-    title: {
-      tr: "NotlarSende",
-      en: "NotlarSende"
-    },
-    description: {
-      tr: "Üniversite öğrencilerinin ders notlarını dijital ortamda saklamasını ve paylaşmasını sağlayan kapsamlı bir not paylaşım platformudur.",
-      en: "A comprehensive note-sharing platform that enables university students to store and share their course notes digitally."
-    },
-    detailedDescription: {
-      tr: "NotlarSende, üniversite öğrencilerinin ders notlarını dijital ortamda saklamasını ve paylaşmasını sağlayan kapsamlı bir not paylaşım platformudur.\n\nGelişmiş arama ve filtreleme özellikleri ile öğrenciler ihtiyaç duydukları ders notlarına kolayca erişebilirler. Kullanıcılar kendi notlarını yükleyebilir, başkalarının notlarını inceleyebilir ve yorum yapabilirler. Django framework'ü ile güvenli ve hızlı bir altyapı sunulur.",
-      en: "NotlarSende is a comprehensive academic collaboration platform enabling university students to digitally store, categorize, and discover lecture notes.\n\nFeaturing multi-tier search and filtering, students easily find notes tailored to their university, department, and course codes. Built with the Django framework, it provides secure user authentication and structured document archiving."
-    },
-    image: "/img/Not.png",
-    github: "https://github.com/uygar-gormez28/NotlarSende",
-    tags: ["Django", "Python", "HTML5", "CSS3", "JavaScript"],
-    documents: [],
-    caseStudy: {
-      clientOrContext: {
-        tr: "Üniversite Öğrencileri & Akademik Topluluk",
-        en: "University Students & Academic Community"
-      },
-      timeline: {
-        tr: "Akademik Proje / Bağımsız Geliştirme",
-        en: "Academic Project / Independent Build"
-      },
-      role: {
-        tr: "Full Stack Developer (Backend Ağırlıklı)",
-        en: "Full Stack Developer (Backend Focused)"
-      },
-      status: {
-        tr: "Tamamlandı & Açık Kaynak",
-        en: "Completed & Open Source"
-      },
-      overview: {
-        tr: "NotlarSende, üniversite öğrencilerinin dönem boyunca tuttuğu ders notlarını, vize/final hazırlık özetlerini ve dokümanlarını üniversite, bölüm ve ders kodu hiyerarşisi altında organize edip paylaştığı bir web platformudur.",
-        en: "NotlarSende is a structured academic sharing hub where college students organize and share lecture notes, exam prep sheets, and study materials categorized by university, department, and course codes."
-      },
-      problem: {
-        tr: "Öğrencilerin sınav dönemlerinde kaliteli ders notlarına ulaşması çoğunlukla WhatsApp grupları ve kaybolan linkler yüzünden oldukça güçtür. Aranan geçmiş dönem notları bulunamaz ve bilgi paylaşımı düzensizdir.",
-        en: "Students struggle to locate reliable lecture notes during exam weeks due to scattered chat threads and broken cloud links. Historical course materials disappear without a searchable catalog."
-      },
-      goals: {
-        tr: [
-          "Üniversite, fakülte, bölüm ve ders kodu bazlı hiyerarşik bir dosya indeksleme sistemi kurmak.",
-          "Öğrencilerin güvenli profil açıp not yükleyebileceği ve diğer notları oylayabileceği bir yapı oluşturmak.",
-          "Python ve Django altyapısıyla güvenli dosya doğrulama ve kullanıcı yetkilendirmesi sağlamak."
-        ],
-        en: [
-          "Build a hierarchical database index linking University → Department → Course → Document.",
-          "Provide secure student authentication, file uploading, and peer commentary features.",
-          "Utilize Python and Django to validate documents and enforce server-side security."
-        ]
-      },
-      solution: {
-        tr: "Django'nun Model-View-Template (MVT) mimarisi kullanılarak ilişkisel bir veri tabanı şeması modellendi. Kullanıcılar yüklemek istedikleri notun ders kodunu ve dönemini seçerek PDF/resim formatında dosya yükleyebilir; gelişmiş arama çubuğu ile tüm içerikler saniyeler içinde taranabilir.",
-        en: "Implemented a relational Django MVT architecture with custom models for universities, courses, and materials. Students tag uploads with academic metadata, enabling fast multi-level keyword filtering."
-      },
-      features: [
-        {
-          number: "01",
-          title: {
-            tr: "Hiyerarşik Arama & Filtreleme",
-            en: "Hierarchical Search & Filtering"
-          },
-          description: {
-            tr: "Üniversite, bölüm ve ders adına göre dinamik filtreleme motoru ile anında not bulma.",
-            en: "Instant note discovery filtered dynamically by university, department, and course titles."
-          }
-        },
-        {
-          number: "02",
-          title: {
-            tr: "Güvenli Öğrenci Oturumu & Profil",
-            en: "Secure Student Authentication"
-          },
-          description: {
-            tr: "Django Auth sistemi ile güvenli parola saklama, profil yönetimi ve yüklenen notların takibi.",
-            en: "Built on Django Auth for encrypted credentials, profile management, and upload tracking."
-          }
-        },
-        {
-          number: "03",
-          title: {
-            tr: "Doküman Yükleme & Doğrulama",
-            en: "Document Upload Validation"
-          },
-          description: {
-            tr: "Sunucu tarafında dosya uzantısı, boyutu ve güvenliği denetlenen dosya yükleme mekanizması.",
-            en: "Server-side MIME type and size checks safeguarding against malicious file uploads."
-          }
-        }
-      ],
-      contributions: [
-        {
-          category: {
-            tr: "Full Stack Geliştirme",
-            en: "Full Stack Implementation"
-          },
-          items: {
-            tr: [
-              "Django modellerini (University, Department, Course, Note) ve ilişkisel veritabanı şemasını tasarladım.",
-              "Kullanıcı giriş, kayıt ve oturum yönetimi akışlarını Django Auth ile uyguladım.",
-              "Ders notları için filtreleme ve arama sorgularını optimize ettim."
-            ],
-            en: [
-              "Architected relational Django models (University, Department, Course, Note) and database schemas.",
-              "Implemented student authentication, session lifecycles, and access guards with Django Auth.",
-              "Optimized database queries for multi-parameter academic filtering."
-            ]
-          }
-        }
-      ],
-      techStackCategorized: {
-        frontend: ["HTML5", "CSS3 / Bootstrap", "JavaScript (Vanilla)"],
-        backend: ["Python", "Django Framework (MVT Architecture)"],
-        database: ["SQLite / PostgreSQL", "Django ORM"],
-        tools: ["Git & GitHub", "Virtualenv", "VS Code"]
-      },
-      architecture: {
-        summary: {
-          tr: "Klasik ve sağlam Django Model-View-Template mimarisi. Kullanıcı istekleri Django URL yönlendiricisi üzerinden filtrelenir; ORM üzerinden veritabanı sorguları yapılarak şablonlara güvenle render edilir.",
-          en: "Standard Django Model-View-Template pattern: requests route through Django views, queried via Django ORM, and rendered with server-side templates."
-        },
-        flow: [
-          { from: "Student Browser", to: "Django URL Router", label: "Search & View Requests" },
-          { from: "Django Views", to: "Django ORM", label: "Relational Queries" },
-          { from: "Django ORM", to: "Database (SQLite/PostgreSQL)", label: "Course & Document Data" },
-          { from: "Django Views", to: "Static & Media Storage", label: "PDF / Note Retrieval" }
-        ]
-      },
-      developmentProcess: [
-        {
-          step: "01",
-          title: {
-            tr: "İlişkisel Veritabanı Tasarımı",
-            en: "Relational Schema Modeling"
-          },
-          description: {
-            tr: "Akademik hiyerarşiyi temsil eden modeller kurgulandı ve migration'lar hazırlandı.",
-            en: "Designed relational models reflecting academic hierarchies with foreign key constraints."
-          }
-        },
-        {
-          step: "02",
-          title: {
-            tr: "Yetkilendirme & CRUD İşlemleri",
-            en: "Auth & Core CRUD Workflows"
-          },
-          description: {
-            tr: "Not yükleme, listeleme, silme ve kullanıcı profili yetki kontrolleri kodlandı.",
-            en: "Programmed file uploading, listing, deletion, and authorization checks in Django."
-          }
-        },
-        {
-          step: "03",
-          title: {
-            tr: "Arama Arayüzü & Testler",
-            en: "Search Interface & Testing"
-          },
-          description: {
-            tr: "Arama ve filtreleme formları test edildi; dosya boyutu limitleri doğrulandı.",
-            en: "Conducted testing on search queries, file validation rules, and template responsiveness."
-          }
-        }
-      ],
-      challenges: [
-        {
-          title: {
-            tr: "Çok Seviyeli Akademik Filtreleme",
-            en: "Multi-Level Academic Category Filtering"
-          },
-          problem: {
-            tr: "Bir üniversite seçildiğinde sadece o üniversiteye ait bölümlerin ve ders kodlarının dinamik listelenmesi gerekiyordu.",
-            en: "Filtering courses required dynamic dependency so selecting a university only displayed related departments."
-          },
-          solution: {
-            tr: "Django view seviyesinde optimize edilmiş query parametreleri ve ilişkisel `select_related` sorguları kullanılarak gereksiz veritabanı yükü önlendi.",
-            en: "Utilized indexed query params and optimized `select_related` ORM calls to ensure sub-millisecond lookups."
-          },
-          outcome: {
-            tr: "Büyük not arşivlerinde bile hızlı ve hatasız arama performansı elde edildi.",
-            en: "Achieved instantaneous query response times across nested course catalogs."
-          }
-        }
-      ],
-      lessonsLearned: {
-        tr: [
-          "Python ve Django ekosisteminde MVC/MVT mimarisinin ve Django ORM yeteneklerinin derinlemesine kavranması.",
-          "Sunucu taraflı dosya yükleme güvenliği ve kullanıcı girdisi doğrulama prensiplerinin pekiştirilmesi."
-        ],
-        en: [
-          "Gained solid proficiency in Django's MVT pattern, ORM query optimizations, and form validations.",
-          "Reinforced principles of server-side file sanitation and defensive security checks."
-        ]
-      },
-      gallery: [
-        {
-          url: "/img/Not.png",
-          caption: {
-            tr: "NotlarSende - Akademik Not Paylaşım Ana Sayfası",
-            en: "NotlarSende - Academic Note Sharing Homepage"
-          }
-        }
-      ]
-    }
-  },
-  {
     id: "lotus-ai-internship",
     featured: false,
     category: {
@@ -1143,219 +1430,6 @@ export const projects = [
           caption: {
             tr: "LotusAI Staj Portföyü - Veri Analizi ve Model Çıktıları",
             en: "LotusAI Internship Portfolio - ML Metrics & Analytics"
-          }
-        }
-      ]
-    }
-  },
-  {
-    id: "akgun",
-    featured: false,
-    category: {
-      tr: "E-Ticaret Web Uygulaması",
-      en: "E-Commerce Web Application"
-    },
-    title: {
-      tr: "AKGÜN A.Ş",
-      en: "AKGÜN A.Ş"
-    },
-    description: {
-      tr: "Frontend ve web geliştirme becerilerimi pekiştirmek amacıyla geliştirdiğim sepet ve ürün akışına sahip modern e-ticaret uygulaması.",
-      en: "Modern e-commerce application featuring shopping cart and product flow developed to practice and consolidate frontend skills."
-    },
-    detailedDescription: {
-      tr: "Frontend ve web geliştirme becerilerimi pekiştirmek amacıyla geliştirdiğim Akgün Ticaret e-ticaret uygulaması. Proje kapsamında React, TypeScript ve modern web teknolojilerini kullanarak dinamik ürün listeleme, sepet yönetimi ve responsive arayüz tasarımları üzerinde pratik yapma şansı edindim.",
-      en: "Akgün Ticaret e-commerce application built to consolidate modern frontend and TypeScript engineering skills. The project features dynamic product categorization, persistent shopping cart state, and responsive layouts."
-    },
-    image: "/img/akgun.png",
-    github: "https://github.com/uygar-gormez28/AKGUN-TICARET",
-    tags: ["React", "TypeScript", "Tailwind CSS"],
-    documents: [],
-    caseStudy: {
-      clientOrContext: {
-        tr: "Kişisel Mühendislik Projesi / Pratik",
-        en: "Personal Engineering Project / Practice"
-      },
-      timeline: {
-        tr: "2 Hafta",
-        en: "2 Weeks"
-      },
-      role: {
-        tr: "Frontend Developer",
-        en: "Frontend Developer"
-      },
-      status: {
-        tr: "Tamamlandı & Açık Kaynak",
-        en: "Completed & Open Source"
-      },
-      overview: {
-        tr: "AKGÜN A.Ş, modern bir e-ticaret platformunun temel işlevlerini (ürün arama, kategori filtreleme, dinamik sepet yönetimi ve sipariş özeti) React ve TypeScript mimarisiyle hayata geçiren bir frontend projesidir.",
-        en: "AKGÜN A.Ş is a frontend e-commerce web application implementing core digital retail workflows (product discovery, category filtering, persistent cart state, and order summary) using React and TypeScript."
-      },
-      problem: {
-        tr: "E-ticaret arayüzlerinde sepet durumunun sayfa yenilendiğinde kaybolmaması, dinamik fiyat ve miktar hesaplamalarının tip güvenliğiyle hatasız yapılması ve mobil cihazlarda akıcı kalması kritik bir mühendislik gereksinimidir.",
-        en: "E-commerce UIs require reliable state persistence across reloads, strict type-safety for price and quantity calculations, and jank-free mobile responsiveness."
-      },
-      goals: {
-        tr: [
-          "TypeScript ile tip güvenli bir sepet ve ürün veri modeli inşa etmek.",
-          "LocalStorage senkronizasyonu ile sepet durumunu tarayıcı hafızasında kalıcı tutmak.",
-          "Tailwind CSS ile modern, temiz ve modüler bileşenler geliştirmek."
-        ],
-        en: [
-          "Construct strict TypeScript interfaces for cart and product data structures.",
-          "Persist cart items across browser sessions with LocalStorage synchronization.",
-          "Deliver a modular, responsive UI component system with Tailwind CSS."
-        ]
-      },
-      solution: {
-        tr: "React custom hook yapıları (useCart) kullanılarak sepet iş mantığı arayüz bileşenlerinden ayrıştırıldı. TypeScript arayüzleri ile ürün ekleme, çıkarma ve miktar güncelleme işlemleri hatasız hale getirildi; Tailwind CSS ile modern kartlar tasarlandı.",
-        en: "Decoupled shopping cart business logic into reusable custom React hooks (`useCart`), enforced strict TypeScript interfaces across state transitions, and built modular product grids with Tailwind CSS."
-      },
-      features: [
-        {
-          number: "01",
-          title: {
-            tr: "Dinamik Sepet Yönetimi",
-            en: "Dynamic Shopping Cart Management"
-          },
-          description: {
-            tr: "Ürün ekleme, adet artırma/azaltma, sepetten çıkarma ve anlık toplam fiyat hesaplama.",
-            en: "Add-to-cart, quantity adjustments, item removal, and instant price total calculations."
-          }
-        },
-        {
-          number: "02",
-          title: {
-            tr: "Kalıcı Durum (LocalStorage Sync)",
-            en: "Persistent Cart State"
-          },
-          description: {
-            tr: "Sayfa yenilendiğinde veya tarayıcı kapatıldığında sepet verilerinin korunması.",
-            en: "Preserves cart items across page reloads and browser sessions via LocalStorage."
-          }
-        },
-        {
-          number: "03",
-          title: {
-            tr: "Tip Güvenli TypeScript Mimarisi",
-            en: "Type-Safe Architecture"
-          },
-          description: {
-            tr: "Ürün katalogları ve sepet aksiyonları için katı TypeScript tip tanımları.",
-            en: "Strict interface contracts for product payloads, discounts, and dispatch actions."
-          }
-        }
-      ],
-      contributions: [
-        {
-          category: {
-            tr: "Frontend & Durum Yönetimi",
-            en: "Frontend & State Architecture"
-          },
-          items: {
-            tr: [
-              "Tüm e-ticaret bileşenlerini React 18 ve TypeScript ile sıfırdan geliştirdim.",
-              "Custom hook mimarisiyle sepet hesaplamalarını ve veri kalıcılığını yönettim.",
-              "Tailwind CSS ile responsive ürün listeleme ve sepet çekmecesi tasarladım."
-            ],
-            en: [
-              "Built all retail components from scratch using React 18 and TypeScript.",
-              "Engineered custom state management hooks for cart arithmetic and storage sync.",
-              "Designed responsive product grids and cart slide-overs with Tailwind CSS."
-            ]
-          }
-        }
-      ],
-      techStackCategorized: {
-        frontend: ["React 18", "TypeScript", "Tailwind CSS"],
-        backend: ["Client-Side State Engine"],
-        database: ["Browser LocalStorage"],
-        tools: ["Vite", "Git & GitHub", "ESLint"]
-      },
-      architecture: {
-        summary: {
-          tr: "Vite tabanlı React tek sayfa uygulaması. Ürün verileri tipleştirilmiş modelden okunur; sepet operasyonları useCart hook'u üzerinden hem React state'ine hem de LocalStorage'a senkronize edilir.",
-          en: "Vite-powered React SPA: typed product data flows through presentation components, while cart interactions sync reactively between React state and LocalStorage via custom hooks."
-        },
-        flow: [
-          { from: "Product Catalog", to: "Product Card Components", label: "Typed Props" },
-          { from: "User Action (Add/Remove)", to: "useCart Custom Hook", label: "State Dispatch" },
-          { from: "useCart Hook", to: "Browser LocalStorage", label: "Persistent Sync" },
-          { from: "useCart Hook", to: "Cart Drawer / Header", label: "Reactive Counter & Total" }
-        ]
-      },
-      developmentProcess: [
-        {
-          step: "01",
-          title: {
-            tr: "TypeScript Tipleri & Modelleme",
-            en: "Type Definitions & Modeling"
-          },
-          description: {
-            tr: "Product ve CartItem arayüzleri, sepet aksiyon tipleri tanımlandı.",
-            en: "Defined strict Product, CartItem, and Action interfaces in TypeScript."
-          }
-        },
-        {
-          step: "02",
-          title: {
-            tr: "useCart Hook & Sepet Mantığı",
-            en: "useCart Hook & Logic"
-          },
-          description: {
-            tr: "Sepet hesaplamaları, LocalStorage okuma/yazma ve durum güncellemeleri kodlandı.",
-            en: "Programmed cart arithmetic, LocalStorage syncing, and error boundaries."
-          }
-        },
-        {
-          step: "03",
-          title: {
-            tr: "Arayüz Tasarımı & Testler",
-            en: "UI Styling & Testing"
-          },
-          description: {
-            tr: "Tailwind ile modern kartlar kodlandı; mobil uyumluluk ve uç durumlar test edildi.",
-            en: "Styled responsive cards with Tailwind and verified edge cases like empty carts."
-          }
-        }
-      ],
-      challenges: [
-        {
-          title: {
-            tr: "Sepet Durumunun Senkronizasyonu & Sayısal Hesaplama",
-            en: "Cart State Synchronization and Float Precision"
-          },
-          problem: {
-            tr: "Adet güncellemelerinde toplam tutarın ve miktar sınırlarının tutarlı kalması gerekiyordu.",
-            en: "Ensuring item counters and price summaries remained mathematically consistent across rapid user clicks."
-          },
-          solution: {
-            tr: "Immutable state yaklaşımları ve TypeScript korumaları ile sepet hesaplamaları izole bir reducer mantığıyla yönetildi.",
-            en: "Applied immutable state updates and explicit numeric rounding within an isolated custom hook."
-          },
-          outcome: {
-            tr: "Hızlı tıklamalarda dahi hatasız, akıcı bir sepet deneyimi elde edildi.",
-            en: "Guaranteed robust, zero-glitch cart arithmetic across all interaction speeds."
-          }
-        }
-      ],
-      lessonsLearned: {
-        tr: [
-          "TypeScript'in büyük UI projelerinde olası runtime hatalarını henüz geliştirme aşamasında nasıl önlediğini pekiştirdim.",
-          "Custom hook'lar ile arayüz katmanı ile iş mantığını birbirinden temiz şekilde ayırmanın mimari faydasını gördüm."
-        ],
-        en: [
-          "Solidified how TypeScript interfaces eliminate runtime exceptions during complex state mutations.",
-          "Appreciated the architectural clean-code benefits of decoupling business state into custom hooks."
-        ]
-      },
-      gallery: [
-        {
-          url: "/img/akgun.png",
-          caption: {
-            tr: "AKGÜN A.Ş - E-Ticaret Ürün Listeleme Arayüzü",
-            en: "AKGÜN A.Ş - E-Commerce Product Listing UI"
           }
         }
       ]

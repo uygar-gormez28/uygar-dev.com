@@ -5,6 +5,14 @@ import { useLanguage } from "../context/LanguageContext";
 const Contact = () => {
   const { language } = useLanguage();
 
+  const isMobile =
+    typeof navigator !== "undefined" &&
+    /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+
+  const emailLink = isMobile
+    ? "mailto:uygrgrmz@gmail.com"
+    : "https://mail.google.com/mail/?view=cm&fs=1&to=uygrgrmz@gmail.com";
+
   const contacts = [
     {
       icon: (
@@ -19,7 +27,7 @@ const Contact = () => {
       ),
       label: "Email",
       value: "uygrgrmz@gmail.com",
-      link: "mailto:uygrgrmz@gmail.com",
+      link: emailLink,
       color: "from-blue-500 to-cyan-500",
     },
     {
@@ -47,7 +55,7 @@ const Contact = () => {
   ];
 
   return (
-    <section id="contact" className="py-20 px-4 bg-bg-primary relative border-t border-white/[0.04]">
+    <section id="contact" className="py-20 px-4 bg-bg-primary relative">
       <div className="container mx-auto max-w-6xl">
         
         {/* Section Heading */}
@@ -63,14 +71,17 @@ const Contact = () => {
 
         {/* Contacts Area */}
         <div className="flex flex-wrap justify-center gap-10 sm:gap-14 max-w-5xl mx-auto">
-          {contacts.map((contact, index) => (
-            <FadeIn key={contact.label} delay={index * 150}>
-              <a
-                href={contact.link}
-                target={contact.link.startsWith("mailto:") ? "_self" : "_blank"}
-                rel="noopener noreferrer"
-                className="flex flex-col items-center group cursor-pointer"
-              >
+          {contacts.map((contact, index) => {
+            const isMailto = contact.link.startsWith("mailto:");
+            return (
+              <FadeIn key={contact.label} delay={index * 150}>
+                <a
+                  href={contact.link}
+                  target={isMailto ? undefined : "_blank"}
+                  rel={isMailto ? undefined : "noopener noreferrer"}
+                  aria-label={`${contact.label}: ${contact.value}`}
+                  className="flex flex-col items-center group cursor-pointer"
+                >
                 {/* Circle */}
                 <div
                   className={`w-32 h-32 sm:w-36 sm:h-36 md:w-40 md:h-40 rounded-full bg-gradient-to-br ${
@@ -88,7 +99,7 @@ const Contact = () => {
 
                 {/* Label and Value */}
                 <div className="text-center">
-                  <h3 className="text-white font-bold text-base sm:text-lg mb-1 group-hover:text-purple-300 transition-colors">
+                  <h3 className="text-white font-bold text-base sm:text-lg mb-1 group-hover:text-orange-300 transition-colors">
                     {contact.label}
                   </h3>
                   <p className="text-gray-400 text-xs sm:text-sm font-medium">
@@ -97,7 +108,8 @@ const Contact = () => {
                 </div>
               </a>
             </FadeIn>
-          ))}
+            );
+          })}
         </div>
 
       </div>

@@ -1,5 +1,54 @@
 export const events = [
   {
+    id: "saas-future-bridge-buildathon-26",
+    title: {
+      tr: "SaaS Future Bridge Buildathon '26",
+      en: "SaaS Future Bridge Buildathon '26"
+    },
+    organization: "SaaS Bridge",
+    date: "2 December 2026",
+    location: {
+      tr: "BTM İstanbul",
+      en: "BTM Istanbul"
+    },
+    description: {
+      tr: "Takım arkadaşlarım İbrahim Turhan Bayraktar ve Oğuz Kaan Akgül ile NovAI ekibi olarak 8 saatlik geliştirme maratonunda uçtan uca bir AI ajanı geliştirdik ve ana sahnede jüri önünde 3 dakikalık canlı demo gerçekleştirdik.",
+      en: "Together with my teammates İbrahim Turhan Bayraktar and Oğuz Kaan Akgül as team NovAI, we built an end-to-end AI agent during an 8-hour development marathon and delivered a 3-minute live demo in front of the jury on the main stage."
+    },
+    image: "/img/SaasBridge-Ekran.jpeg",
+    imageClass: "object-center",
+    type: "event",
+    gallery: [
+      "/img/SaasBridge-Ekran.jpeg",
+      "/img/SaaSBridge-Sahne.jpeg",
+      "/img/SaasBridge-Kartlar.jpeg",
+    ],
+    detailedDescription: {
+      tr: `2 Aralık 2026'da BTM İstanbul’da düzenlenen SaaS Future Bridge Buildathon '26 maratonundaydık!
+
+Takım arkadaşlarım İbrahim Turhan BAYRAKTAR ve Oğuz Kaan Akgül ile NovAI ekibi olarak sabah 08:00’den akşam 19:00’a kadar yoğun bir geliştirme süreci geçirdik. Yarışmanın odağı; farklı e-ticaret sitelerine dağılmış fiyat, stok ve müşteri yorumu verilerini gerçek zamanlı toplayıp analiz eden ve bu içgörülerle satışa hazır içerikler (metin, görsel ve video) üreten uçtan uca bir AI ajanı geliştirmekti.
+
+Günün sonunda ilk 3’e giremedik, sağlık olsun. Ama bu tarz maratonların asıl kazancı ödülden ziyade masada yaşanan gerçek mühendislik deneyimi oluyor. Günün bizim adımıza iyi yönleri ve eksileri şöyleydi:
+
+Sahnede 3 dakikalık canlı demo süremiz vardı ve başlangıçta 2,5 dakikayı bulan veri çekme ve çıktı üretme sürecini saatler süren yoğun bir optimizasyonla 23 saniyeye indirmeyi başardık. Kısıtlı zamanda Wiro AI, Scrape.do ve fal.ai servislerini tek bir akışta birleştirip çalışan bir SaaS prototipi çıkardık. Stresli bir sürecin ardından ana sahneye çıkıp ürünümüzü jüri ve katılımcılar önünde canlı olarak sunmak eğlenceli bir tecrübeydi.
+
+Gün içinde değişen akış saatleri, çalışmayan test linkleri ve canlı demo kurallarının süreç ortasında esnetilmesiyle uğraşırken enerjimizin büyük kısmını teknik altyapı ve performans sorunlarını çözmeye harcadık. Bu da ürünümüzün arayüz tasarımına ve sunum hikâyesine ayırabileceğimiz vakti oldukça daralttı. Hackathon ve buildathon ortamlarında yalnızca çalışan ve hızlı bir arka plan mimarisi kurmanın yetmediğini; kısıtlı sürede görsel sunum ve vitrin dengesini de aynı anda yönetmenin ne kadar kritik olduğunu bir kez daha deneyimledik.
+
+Yine de sabahın erken saatlerinden akşam sahne kapanışına kadar tek bir an bile pes etmeden mücadele eden takım arkadaşlarıma, masamıza uğrayıp fikirleriyle katkı sağlayan mentörlere ve emeği geçen herkese teşekkürler.`,
+      en: `We were at the SaaS Future Bridge Buildathon '26 marathon held at BTM Istanbul on December 2, 2026!
+
+Together with my teammates İbrahim Turhan BAYRAKTAR and Oğuz Kaan Akgül as team NovAI, we went through an intense development sprint from 08:00 in the morning until 19:00 in the evening. The challenge was to build an end-to-end AI agent capable of collecting and analyzing real-time pricing, stock, and customer review data scattered across different e-commerce platforms, and generating sales-ready content (copy, visuals, and video) from those insights.
+
+By the end of the day, we didn't finish in the top 3 — that's completely fine. In marathons like this, the real takeaway is always the hands-on engineering experience at the table rather than the trophy. Here is how the day's highs and lows played out for us:
+
+We had a 3-minute live demo slot on stage, and through hours of focused optimization we managed to cut our end-to-end data extraction and content generation time from 2.5 minutes down to 23 seconds. Under tight time constraints, we integrated Wiro AI, Scrape.do, and fal.ai into a single unified workflow and shipped a working SaaS prototype. Taking the main stage after a high-pressure sprint to present our product live in front of the jury and attendees was a thrilling experience.
+
+Throughout the day, shifting schedule times, broken test links, and mid-event adjustments to the live demo rules meant we spent most of our energy solving backend infrastructure and performance bottlenecks. That significantly narrowed the time we could dedicate to polishing the UI and our presentation narrative. It reinforced a key lesson about hackathons and buildathons: having a fast, working backend architecture isn't enough on its own — balancing engineering execution with visual polish and storytelling under time pressure is just as critical.
+
+Still, a huge thank you to my teammates who pushed relentlessly from early morning until the closing stage without giving up for a single moment, to the mentors who stopped by our table with valuable ideas, and to everyone who helped make the event happen.`
+    }
+  },
+  {
     id: "agentcon-istanbul",
     title: {
       tr: "AgentCon Istanbul",

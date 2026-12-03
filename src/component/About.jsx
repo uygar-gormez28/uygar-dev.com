@@ -70,7 +70,7 @@ const About = () => {
   ];
 
   return (
-    <section id="about" className="py-20 px-4 bg-bg-primary relative border-t border-white/[0.04]">
+    <section id="about" className="py-20 px-4 bg-bg-primary relative">
       <div className="max-w-container mx-auto">
         
         {/* Section Heading */}
@@ -94,25 +94,25 @@ const About = () => {
                 {language === 'tr' ? (
                   <>
                     <p>
-                      Bilgisayar Mühendisliği mezunuyum. Üniversite sürecimde üç farklı staj yaparak yazılım geliştirme alanında deneyim kazandım ve gerçek projelerde yer aldım.
+                      Bilgisayar Mühendisliği mezunuyum; eş zamanlı olarak Anadolu Üniversitesi Yapay Zeka Destekli Kodlama bölümünde eğitimime devam ediyorum. Veri bilimi, IT altyapısı ve yazılım geliştirme alanlarında tamamladığım üç farklı stajın ardından son olarak <strong className="text-white font-semibold">Max Potential</strong>&apos;da <strong className="text-white font-semibold">Certifi LMS</strong> platformunun full-stack geliştirme süreçlerinde görev aldım.
                     </p>
                     <p>
-                      Son stajımı <strong className="text-white font-semibold">Max Potential</strong> bünyesinde tamamladım. Eczacıbaşı Geleceğe Smaç Programı kapsamında geliştirilen <strong className="text-white font-semibold">Certifi LMS</strong> projesinde <span className="text-purple-400 font-medium">Next.js, React, TypeScript ve Supabase</span> kullanarak hem frontend hem de backend geliştirmelerinde görev aldım.
+                      Kurumsal stajlarımın yanı sıra freelance web projeleri geliştiriyor; buildathon ve hackathon gibi yarışmalarda <span className="text-orange-400 font-medium">Koby AI</span> gibi gerçek zamanlı veri çekme ve yapay zeka odaklı ürünler üretiyorum. <strong className="text-white font-semibold">Teknopark Ankara &amp; NAR Kampüs Veri Bilimi ve Makine Öğrenmesi Bootcamp</strong>&apos;i ile veri işleme ve modelleme tarafındaki pratiğimi ileri taşıyorum.
                     </p>
                     <p>
-                      Yeni teknolojiler öğrenmeyi ve fikirlerimi çalışan projelere dönüştürmeyi seviyorum. Hedefim, kendimi hem frontend hem de backend alanlarında geliştirerek <span className="text-purple-400 font-medium">Full Stack Developer</span> olarak kariyerime devam etmek.
+                      Yeni teknolojileri hızla üretime dönüştürmeyi seven bir mühendis olarak kariyerime; yazılım geliştirme altyapımı <span className="text-orange-400 font-medium">Veri Bilimi, Veri Mühendisliği ve Yapay Zeka</span> çözümleriyle birleştirerek devam etmeyi hedefliyorum.
                     </p>
                   </>
                 ) : (
                   <>
                     <p>
-                      I am a Computer Engineering graduate. Throughout my university journey, I gained hands-on software development experience through three distinct internships and contributed to real-world projects.
+                      I am a Computer Engineering graduate, concurrently continuing my education in the AI-Assisted Coding program at Anadolu University. Following three internships across data science, IT infrastructure, and software development, I most recently took part in the full-stack development of the <strong className="text-white font-semibold">Certifi LMS</strong> platform at <strong className="text-white font-semibold">Max Potential</strong>.
                     </p>
                     <p>
-                      I completed my most recent internship at <strong className="text-white font-semibold">Max Potential</strong>. In the <strong className="text-white font-semibold">Certifi LMS</strong> project developed for the Eczacıbaşı Geleceğe Smaç Program, I contributed to both frontend and backend development using <span className="text-purple-400 font-medium">Next.js, React, TypeScript, and Supabase</span>.
+                      Alongside my corporate internships, I build freelance web projects and ship real-time data extraction and AI-focused products like <span className="text-orange-400 font-medium">Koby AI</span> in buildathons and hackathons. I am advancing my practical skills in data processing and modeling through the <strong className="text-white font-semibold">Teknopark Ankara &amp; NAR Kampüs Data Science and Machine Learning Bootcamp</strong>.
                     </p>
                     <p>
-                      I enjoy learning new technologies and turning ideas into functional, living projects. My goal is to advance across both frontend and backend domains to pursue my career as a <span className="text-purple-400 font-medium">Full Stack Developer</span>.
+                      As an engineer who enjoys rapidly turning emerging technologies into production-ready work, I aim to continue my career by combining my software development foundation with <span className="text-orange-400 font-medium">Data Science, Data Engineering, and Artificial Intelligence</span> solutions.
                     </p>
                   </>
                 )}
@@ -130,9 +130,9 @@ const About = () => {
                   title={language === 'tr' ? "Fotoğrafı büyüt" : "Expand photo"}
                 >
                   {/* Subtle backlight aura */}
-                  <div className="absolute -inset-2 rounded-full bg-gradient-to-tr from-blue-500/20 via-purple-500/20 to-pink-500/20 blur-xl opacity-75 group-hover:opacity-100 transition-opacity duration-300 -z-10" />
+                  <div className="absolute -inset-2 rounded-full bg-gradient-to-tr from-[#86396E]/30 via-[#B84A58]/20 to-[#F97316]/25 blur-xl opacity-75 group-hover:opacity-100 transition-opacity duration-300 -z-10" />
                   
-                  <div className="h-52 w-52 sm:h-60 sm:w-60 rounded-full overflow-hidden border-2 border-white/20 group-hover:border-purple-400/60 shadow-2xl transition-all duration-300 relative">
+                  <div className="h-60 w-60 sm:h-72 sm:w-72 lg:h-80 lg:w-80 rounded-full overflow-hidden border-2 border-white/20 group-hover:border-orange-400/60 shadow-2xl transition-all duration-300 relative">
                     <img
                       src="/img/PP.jpeg"
                       alt="Uygar Görmez"
@@ -143,7 +143,7 @@ const About = () => {
 
                 <div className="mt-5 text-center">
                   <h3 className="text-2xl font-bold font-heading text-white">Uygar Görmez</h3>
-                  <p className="text-purple-400 text-xs font-semibold uppercase tracking-wider mt-1.5">
+                  <p className="text-orange-400 text-xs font-semibold uppercase tracking-wider mt-1.5">
                     Full Stack Developer
                   </p>
                 </div>
@@ -154,7 +154,7 @@ const About = () => {
         </div>
 
         {/* Section 2: Technical Skills Grid */}
-        <div className="pt-8 border-t border-white/[0.06] max-w-5xl mx-auto">
+        <div className="pt-8 max-w-5xl mx-auto">
           <FadeIn delay={250}>
             <div className="mb-6">
               <h3 className="text-xl sm:text-2xl font-bold font-heading text-white">
@@ -162,27 +162,22 @@ const About = () => {
               </h3>
             </div>
 
-            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
               {techCategories.map((category) => (
-                <div 
-                  key={category.title} 
-                  className="p-5 rounded-2xl bg-white/[0.02] border border-white/[0.08] hover:border-purple-500/30 transition-all duration-200 flex flex-col h-full hover:bg-white/[0.04]"
-                >
-                  <div className="mb-3 pb-2.5 border-b border-white/[0.06]">
-                    <h4 className="text-xs font-bold tracking-wider uppercase text-white">
-                      {category.title}
-                    </h4>
-                  </div>
-                  <div className="flex flex-wrap gap-1.5">
+                <div key={category.title} className="flex flex-col">
+                  <h4 className="text-xs font-mono font-bold tracking-widest uppercase text-orange-400 mb-3">
+                    {category.title}
+                  </h4>
+                  <ul className="space-y-1.5">
                     {category.skills.map((skill) => (
-                      <span 
-                        key={skill} 
-                        className="text-xs px-2.5 py-1 rounded-lg bg-white/[0.04] text-content-primary border border-white/[0.06] font-medium"
+                      <li
+                        key={skill}
+                        className="text-sm text-content-secondary hover:text-white transition-colors font-medium"
                       >
                         {skill}
-                      </span>
+                      </li>
                     ))}
-                  </div>
+                  </ul>
                 </div>
               ))}
             </div>
@@ -190,7 +185,7 @@ const About = () => {
         </div>
 
         {/* Section 3: Professional Certificates Grid */}
-        <div className="mt-14 pt-8 border-t border-white/[0.06] max-w-5xl mx-auto">
+        <div className="mt-14 pt-8 max-w-5xl mx-auto">
           <FadeIn delay={300}>
             <div className="mb-6">
               <h3 className="text-xl sm:text-2xl font-bold font-heading text-white">
@@ -203,7 +198,7 @@ const About = () => {
                 <button
                   key={cert.name}
                   onClick={() => setSelectedCert(cert)}
-                  className="flex flex-col justify-between p-4 sm:p-5 rounded-2xl bg-white/[0.02] border border-white/[0.08] hover:border-purple-500/60 transition-all duration-300 text-left group w-full cursor-pointer relative overflow-hidden min-h-[140px] shadow-sm hover:shadow-xl hover:shadow-purple-500/15"
+                  className="flex flex-col justify-between p-4 sm:p-5 rounded-2xl bg-white/[0.02] border border-white/[0.08] hover:border-orange-500/50 transition-all duration-300 text-left group w-full cursor-pointer relative overflow-hidden min-h-[140px] shadow-sm hover:shadow-xl hover:shadow-orange-950/30"
                 >
                   {/* Hover Certificate Image Background Preview */}
                   <div className="absolute inset-0 overflow-hidden pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-[#0E1017]">
@@ -217,7 +212,7 @@ const About = () => {
                   {/* Foreground Content - Fades out smoothly on hover */}
                   <div className="relative z-10 flex flex-col justify-between h-full w-full transition-opacity duration-300 group-hover:opacity-0">
                     <div>
-                      <span className="text-[10px] uppercase tracking-wider font-bold text-purple-400 mb-1.5 block">
+                      <span className="text-[10px] uppercase tracking-wider font-bold text-orange-400 mb-1.5 block">
                         {cert.issuer}
                       </span>
                       <span className="text-content-primary font-semibold text-sm leading-snug block drop-shadow-sm">
@@ -245,7 +240,7 @@ const About = () => {
           className="fixed inset-0 z-50 flex items-center justify-center bg-black/85 backdrop-blur-md cursor-zoom-out p-4"
           onClick={() => setIsModalOpen(false)}
         >
-          <div className="relative w-72 h-72 sm:w-96 sm:h-96 overflow-hidden rounded-full border-4 border-purple-500/40 shadow-2xl animate-in zoom-in-95 duration-200">
+          <div className="relative w-72 h-72 sm:w-96 sm:h-96 overflow-hidden rounded-full border-4 border-[#86396E]/50 shadow-2xl animate-in zoom-in-95 duration-200">
             <img 
               src="/img/PP.jpeg" 
               alt="Uygar Görmez" 
@@ -281,7 +276,7 @@ const About = () => {
               />
             </div>
             <div className="text-center text-content-primary py-3 px-4 font-semibold text-sm border-t border-white/[0.08] bg-black/40">
-              {selectedCert.name} — <span className="text-purple-400">{selectedCert.issuer}</span>
+              {selectedCert.name} — <span className="text-orange-400">{selectedCert.issuer}</span>
             </div>
           </div>
         </div>
