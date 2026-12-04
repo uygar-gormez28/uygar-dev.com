@@ -134,7 +134,7 @@ const About = () => {
                   
                   <div className="h-60 w-60 sm:h-72 sm:w-72 lg:h-80 lg:w-80 rounded-full overflow-hidden border-2 border-white/20 group-hover:border-orange-400/60 shadow-2xl transition-all duration-300 relative">
                     <img
-                      src="/img/PP.jpeg"
+                      src="/img/profil.jpeg"
                       alt="Uygar Görmez"
                       className="h-full w-full object-cover group-hover:scale-105 transition-transform duration-500"
                     />
@@ -242,7 +242,7 @@ const About = () => {
         >
           <div className="relative w-72 h-72 sm:w-96 sm:h-96 overflow-hidden rounded-full border-4 border-[#86396E]/50 shadow-2xl animate-in zoom-in-95 duration-200">
             <img 
-              src="/img/PP.jpeg" 
+              src="/img/profil.jpeg" 
               alt="Uygar Görmez" 
               className="w-full h-full object-cover select-none"
             />
