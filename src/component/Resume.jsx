@@ -1,9 +1,21 @@
-import React from "react";
+import React, { useState, useEffect } from "react";
 import FadeIn from "./FadeIn";
 import { useLanguage } from "../context/LanguageContext";
 
 const Resume = () => {
   const { language } = useLanguage();
+  const [activeCertModal, setActiveCertModal] = useState(null);
+
+  useEffect(() => {
+    if (!activeCertModal) return;
+    const handleKeyDown = (e) => {
+      if (e.key === "Escape") {
+        setActiveCertModal(null);
+      }
+    };
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, [activeCertModal]);
 
   const timelineList = language === 'tr' ? [
     {
@@ -104,9 +116,27 @@ const Resume = () => {
       bulletColor: "text-orange-400",
       title: "Veri Bilimi ve Makine Öğrenmesi Bootcamp",
       subtitle: "Teknopark Ankara • NAR Kampüs • Türkiye Yapay Zeka Akademisi",
-      period: "Kasım 2026 - Aralık 2026 (Devam Ediyor)",
+      period: "Kasım 2026 - 27 Aralık 2026",
       items: [
-        <>Seçili 100 katılımcı ile 4 haftalık yoğun program kapsamında <strong className="font-semibold text-white">Python, Pandas, NumPy, Matplotlib ve Scikit-learn</strong> araçlarıyla veri analizi ve makine öğrenmesi uygulamaları.</>,
+        <>Seçili 100 katılımcı ile 4 haftalık yoğun program kapsamında <strong className="font-semibold text-white">Python, Pandas, NumPy, Matplotlib ve Scikit-learn</strong> araçlarıyla veri analizi ve makine öğrenmesi uygulamalarını 27 Aralık 2026 itibarıyla başarıyla tamamladım.</>,
+        <>
+          Eğitimi başarıyla tamamlayarak{" "}
+          <button
+            type="button"
+            onClick={() =>
+              setActiveCertModal({
+                name: "Veri Bilimi ve Makine Öğrenmesi Bootcamp",
+                issuer: "Teknopark Ankara • NAR Kampüs • Türkiye Yapay Zeka Akademisi",
+                image: "/sertifika/veri-bilimi-ml-bootcamp.png",
+              })
+            }
+            aria-label="Veri Bilimi ve Makine Öğrenmesi Bootcamp sertifika görselini görüntüle"
+            className="text-orange-400 hover:text-orange-300 underline underline-offset-4 decoration-orange-500/50 hover:decoration-orange-400 transition-all font-medium cursor-pointer"
+          >
+            Bitirme Sertifikası
+          </button>{" "}
+          almaya hak kazandım.
+        </>,
       ],
     },
   ] : [
@@ -208,9 +238,27 @@ const Resume = () => {
       bulletColor: "text-orange-400",
       title: "Data Science and Machine Learning Bootcamp",
       subtitle: "Teknopark Ankara • NAR Kampüs • Türkiye Yapay Zeka Akademisi",
-      period: "November 2026 - December 2026 (Ongoing)",
+      period: "November 2026 - December 27, 2026",
       items: [
-        <>Hands-on data analysis and machine learning applications using <strong className="font-semibold text-white">Python, Pandas, NumPy, Matplotlib, and Scikit-learn</strong> within a 4-week intensive program among 100 selected participants.</>,
+        <>Successfully completed hands-on data analysis and machine learning applications using <strong className="font-semibold text-white">Python, Pandas, NumPy, Matplotlib, and Scikit-learn</strong> within a 4-week intensive program among 100 selected participants on December 27, 2026.</>,
+        <>
+          Earned the{" "}
+          <button
+            type="button"
+            onClick={() =>
+              setActiveCertModal({
+                name: "Data Science and Machine Learning Bootcamp",
+                issuer: "Teknopark Ankara • NAR Kampüs • Türkiye Yapay Zeka Akademisi",
+                image: "/sertifika/veri-bilimi-ml-bootcamp.png",
+              })
+            }
+            aria-label="View Data Science and Machine Learning Bootcamp certificate image"
+            className="text-orange-400 hover:text-orange-300 underline underline-offset-4 decoration-orange-500/50 hover:decoration-orange-400 transition-all font-medium cursor-pointer"
+          >
+            Completion Certificate
+          </button>{" "}
+          upon successfully completing the program.
+        </>,
       ],
     },
   ];
@@ -279,6 +327,38 @@ const Resume = () => {
           </div>
         </FadeIn>
       </div>
+
+      {/* Certificate Lightbox Modal */}
+      {activeCertModal && (
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/90 backdrop-blur-md p-4 animate-in fade-in duration-200"
+          onClick={() => setActiveCertModal(null)}
+        >
+          <div
+            className="relative max-w-4xl w-full max-h-[90vh] bg-[#12131A] border border-white/10 rounded-2xl overflow-hidden shadow-2xl p-2 flex flex-col"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <button
+              type="button"
+              aria-label={language === 'tr' ? "Kapat" : "Close"}
+              className="absolute top-4 right-4 z-10 bg-black/70 hover:bg-black text-white rounded-full w-9 h-9 flex items-center justify-center transition-colors border border-white/15 cursor-pointer text-sm font-bold"
+              onClick={() => setActiveCertModal(null)}
+            >
+              ✕
+            </button>
+            <div className="overflow-auto flex items-center justify-center p-2">
+              <img
+                src={activeCertModal.image}
+                alt={activeCertModal.name}
+                className="max-w-full max-h-[75vh] object-contain rounded-lg shadow-lg"
+              />
+            </div>
+            <div className="text-center text-content-primary py-3 px-4 font-semibold text-sm border-t border-white/[0.08] bg-black/40">
+              {activeCertModal.name} — <span className="text-orange-400">{activeCertModal.issuer}</span>
+            </div>
+          </div>
+        </div>
+      )}
     </section>
   );
 };

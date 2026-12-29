@@ -28,6 +28,13 @@ const About = () => {
 
   const certificates = [
     {
+      name: language === 'tr'
+        ? "Veri Bilimi ve Makine Öğrenmesi Bootcamp"
+        : "Data Science and Machine Learning Bootcamp",
+      issuer: "Teknopark Ankara • NAR Kampüs • TYZA",
+      image: "/sertifika/veri-bilimi-ml-bootcamp.png"
+    },
+    {
       name: "Claude 101",
       issuer: "Anthropic",
       image: "/sertifika/claude-101.png"
@@ -97,7 +104,7 @@ const About = () => {
                       Bilgisayar Mühendisliği mezunuyum; eş zamanlı olarak Anadolu Üniversitesi Yapay Zeka Destekli Kodlama bölümünde eğitimime devam ediyorum. Veri bilimi, IT altyapısı ve yazılım geliştirme alanlarında tamamladığım üç farklı stajın ardından son olarak <strong className="text-white font-semibold">Max Potential</strong>&apos;da <strong className="text-white font-semibold">Certifi LMS</strong> platformunun full-stack geliştirme süreçlerinde görev aldım.
                     </p>
                     <p>
-                      Kurumsal stajlarımın yanı sıra freelance web projeleri geliştiriyor; buildathon ve hackathon gibi yarışmalarda <span className="text-orange-400 font-medium">Koby AI</span> gibi gerçek zamanlı veri çekme ve yapay zeka odaklı ürünler üretiyorum. <strong className="text-white font-semibold">Teknopark Ankara &amp; NAR Kampüs Veri Bilimi ve Makine Öğrenmesi Bootcamp</strong>&apos;i ile veri işleme ve modelleme tarafındaki pratiğimi ileri taşıyorum.
+                      Kurumsal stajlarımın yanı sıra freelance web projeleri geliştiriyor; buildathon ve hackathon gibi yarışmalarda <span className="text-orange-400 font-medium">Koby AI</span> gibi gerçek zamanlı veri çekme ve yapay zeka odaklı ürünler üretiyorum. Başarıyla tamamladığım <strong className="text-white font-semibold">Teknopark Ankara &amp; NAR Kampüs Veri Bilimi ve Makine Öğrenmesi Bootcamp</strong>&apos;i ile veri işleme ve modelleme tarafındaki pratiğimi ileri taşıdım.
                     </p>
                     <p>
                       Yeni teknolojileri hızla üretime dönüştürmeyi seven bir mühendis olarak kariyerime; yazılım geliştirme altyapımı <span className="text-orange-400 font-medium">Veri Bilimi, Veri Mühendisliği ve Yapay Zeka</span> çözümleriyle birleştirerek devam etmeyi hedefliyorum.
@@ -109,7 +116,7 @@ const About = () => {
                       I am a Computer Engineering graduate, concurrently continuing my education in the AI-Assisted Coding program at Anadolu University. Following three internships across data science, IT infrastructure, and software development, I most recently took part in the full-stack development of the <strong className="text-white font-semibold">Certifi LMS</strong> platform at <strong className="text-white font-semibold">Max Potential</strong>.
                     </p>
                     <p>
-                      Alongside my corporate internships, I build freelance web projects and ship real-time data extraction and AI-focused products like <span className="text-orange-400 font-medium">Koby AI</span> in buildathons and hackathons. I am advancing my practical skills in data processing and modeling through the <strong className="text-white font-semibold">Teknopark Ankara &amp; NAR Kampüs Data Science and Machine Learning Bootcamp</strong>.
+                      Alongside my corporate internships, I build freelance web projects and ship real-time data extraction and AI-focused products like <span className="text-orange-400 font-medium">Koby AI</span> in buildathons and hackathons. Through the <strong className="text-white font-semibold">Teknopark Ankara &amp; NAR Kampüs Data Science and Machine Learning Bootcamp</strong> that I successfully completed, I advanced my practical skills in data processing and modeling.
                     </p>
                     <p>
                       As an engineer who enjoys rapidly turning emerging technologies into production-ready work, I aim to continue my career by combining my software development foundation with <span className="text-orange-400 font-medium">Data Science, Data Engineering, and Artificial Intelligence</span> solutions.
